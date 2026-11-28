@@ -107,7 +107,7 @@ Wikimedia Commons photographic resources are listed below with their authors and
 - **Casablanca Finance City business district (2)** : AyourAchtouk, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Casablanca_Finance_City_35.jpg)
 - **Casablanca Finance City business district (3)** : AyourAchtouk, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Casablanca_Finance_City_37.jpg)
 - **Mint tea in Marrakech** : Adam Harangozó, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Mint_tea,_Marrakesh.jpg)
-- **CTM coach stop** : Bisel91, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:CTM_Bus%27_stop.jpg)
+- **Marrakech intercity bus station** : 瑞丽江的河水, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Gare_Routiere_Voyageurs_Marrakech_-_2026-01-31.jpg)
 - **Grand taxi in central Casablanca** : Sambasoccer27, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Grand_Taxi_in_Centre_Ville_Casablanca.jpg)
 - **Casablanca tram** : Mustapha Ennaimi, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:Casablanca_Tramway.jpg)
 - **Covered Semmarine souk in Marrakech** : DimiTalen, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://commons.wikimedia.org/wiki/File:Covered_Souk_Semmarine,_Marrakech,_2008.jpg)

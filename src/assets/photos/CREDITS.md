@@ -280,7 +280,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | banque-casablanca-cfc.jpg | AyourAchtouk | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Casablanca_Finance_City_35.jpg |
 | epargne-casablanca-cfc.jpg | AyourAchtouk | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Casablanca_Finance_City_37.jpg |
 | the-menthe-marrakech.jpg | Adam Harangozó | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mint_tea,_Marrakesh.jpg |
-| bus-ctm-arret.jpg | Bisel91 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:CTM_Bus%27_stop.jpg |
+| gare-routiere-marrakech-2026.jpg | 瑞丽江的河水 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gare_Routiere_Voyageurs_Marrakech_-_2026-01-31.jpg (31 janvier 2026, redimensionnée à 1 920 × 1 440 px) |
 | grand-taxi-casablanca.jpg | Sambasoccer27 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Grand_Taxi_in_Centre_Ville_Casablanca.jpg |
 | tramway-casablanca.jpg | Mustapha Ennaimi | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Casablanca_Tramway.jpg |
 | souk-semmarine-marrakech.jpg | DimiTalen | CC0 | https://commons.wikimedia.org/wiki/File:Covered_Souk_Semmarine,_Marrakech,_2008.jpg |
