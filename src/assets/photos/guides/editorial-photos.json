@@ -130,16 +130,16 @@
     }
   },
   "ctm-supratours": {
-    "file": "bus-ctm-arret.jpg",
-    "credit": "Bisel91",
+    "file": "gare-routiere-marrakech-2026.jpg",
+    "credit": "瑞丽江的河水",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:CTM_Bus%27_stop.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_Routiere_Voyageurs_Marrakech_-_2026-01-31.jpg",
     "alt": {
-      "fr": "Autocar CTM à un arrêt",
-      "en": "CTM coach at a bus stop",
-      "es": "Autocar de CTM en una parada",
-      "de": "CTM-Reisebus an einer Haltestelle",
-      "ar": "حافلة CTM عند محطة توقف"
+      "fr": "Façade ocre de la gare routière voyageurs de Marrakech",
+      "en": "Ochre facade of Marrakech’s intercity bus station",
+      "es": "Fachada ocre de la estación de autobuses interurbanos de Marrakech",
+      "de": "Ockerfarbene Fassade des Fernbusbahnhofs von Marrakesch",
+      "ar": "واجهة المحطة الطرقية للمسافرين في مراكش بلونها الترابي"
     }
   },
   "buy-car-morocco-mre": {
