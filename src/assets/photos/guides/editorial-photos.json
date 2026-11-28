@@ -66,15 +66,15 @@
   },
   "marrakech-airport": {
     "file": "aeroport-marrakech.jpg",
-    "credit": "Kevinbeets1995",
+    "credit": "瑞丽江的河水",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Marrakech_Airport.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marrakech_Airport_terminal_1_-_2026-01-31.jpg",
     "alt": {
-      "fr": "Aéroport de Marrakech-Ménara",
-      "en": "Marrakech Menara Airport",
-      "es": "Aeropuerto de Marrakech-Menara",
-      "de": "Flughafen Marrakesch-Menara",
-      "ar": "مطار مراكش المنارة"
+      "fr": "Façade du terminal 1 de l’aéroport Marrakech-Ménara, avec ses motifs géométriques",
+      "en": "Geometric facade of Terminal 1 at Marrakech Menara Airport",
+      "es": "Fachada geométrica de la terminal 1 del aeropuerto Marrakech-Menara",
+      "de": "Geometrische Fassade von Terminal 1 am Flughafen Marrakesch-Menara",
+      "ar": "واجهة المبنى رقم 1 في مطار مراكش المنارة بزخارفها الهندسية"
     }
   },
   "airports": {
