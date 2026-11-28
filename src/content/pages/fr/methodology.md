@@ -49,7 +49,7 @@ Les ressources photographiques de Wikimedia Commons sont répertoriées ci-desso
 - **Mosquée Hassan II, Casablanca** : Milamber's portfolio, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg)
 - **Oudayas, Rabat** : Petar Milošević, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Fortifications_of_Rabat,_Kasbah_Udayas_(%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7).jpg)
 - **Jemaa el-Fna, Marrakech** : Herokk, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg)
-- **Al Boraq à Tanger** : SpreeTom, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Al_Boraq_Tangier.jpg)
+- **Al Boraq sur la ligne Tanger–Kénitra** : NezCassé, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:ONCF_Al_Boraq_1205.jpg)
 - **Port Tanger Med** : HrAd, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Tanger_Med_-_02.JPG)
 - **Quai du ferry à Tanger Med** : Bertrand SOUBEYRAND, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Le_cruise-ferry_Excellent_de_GNV_dans_le_port_de_Tanger_MED_au_Maroc_le_30-10-2023.jpg)
 - **Autoroute au Maroc (guide voiture)** : Makary, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:A7_motorway_in_Morocco_2.JPG).
