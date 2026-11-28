@@ -38,7 +38,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | aeroport-agadir.jpg | Werner100359 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Agadir_%E2%80%93_Al_Massira_Airport_01.jpg |
 | toubkal-imlil.jpg | Alexander Klink | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Morocco_Toubkal_National_Park_Imlil_Valley.jpg |
 | cascades-ouzoud.jpg | Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Ouzoud_Falls,_Morocco,_20250126_1357_7467.jpg |
-| cuisine-tajine.jpg | Marco Almbauer | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Moroccan_tajine_with_meat.jpg |
+| cuisine-viande-pruneaux-2026.jpg | Yziyyan | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%84%D8%AD%D9%85_%D8%A8%D8%A7%D9%84%D8%A8%D8%B1%D9%82%D9%88%D9%82_%D9%88%D8%A7%D9%84%D9%84%D9%88%D8%B2_%D9%88%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9.jpg (11 août 2026, original 1 448 × 1 086 px) |
 
 
 ## Photos villes (cities/)

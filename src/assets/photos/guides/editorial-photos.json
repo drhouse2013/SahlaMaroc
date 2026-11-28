@@ -221,16 +221,16 @@
     }
   },
   "moroccan-food": {
-    "file": "cuisine-tajine.jpg",
-    "credit": "Marco Almbauer",
+    "file": "cuisine-viande-pruneaux-2026.jpg",
+    "credit": "Yziyyan",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Moroccan_tajine_with_meat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%84%D8%AD%D9%85_%D8%A8%D8%A7%D9%84%D8%A8%D8%B1%D9%82%D9%88%D9%82_%D9%88%D8%A7%D9%84%D9%84%D9%88%D8%B2_%D9%88%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9.jpg",
     "alt": {
-      "fr": "Tajine marocain à la viande",
-      "en": "Moroccan meat tagine",
-      "es": "Tayín marroquí de carne",
-      "de": "Marokkanische Tajine mit Fleisch",
-      "ar": "طاجين مغربي باللحم"
+      "fr": "Plat marocain de viande aux pruneaux, amandes et olives vertes",
+      "en": "Moroccan meat dish with prunes, almonds and green olives",
+      "es": "Plato marroquí de carne con ciruelas pasas, almendras y aceitunas verdes",
+      "de": "Marokkanisches Fleischgericht mit Trockenpflaumen, Mandeln und grünen Oliven",
+      "ar": "طبق مغربي من اللحم بالبرقوق واللوز والزيتون الأخضر"
     }
   },
   "etiquette": {
