@@ -304,7 +304,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 - aeroport-agadir-2023.jpg : Aéroport Agadir Al Massira (2023). Auteur : Mike Peel (www.mikepeel.net). Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:At_Wiki_Indaba_2023_287.jpg
 - grand-taxi-inezgane.jpg : Grand taxi à Inezgane (2020). Auteur : MustaSensei. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Grand_Taxi_Morocco_Inzgane.jpg
 - distributeur-cih.jpg : Distributeur automatique CIH Bank (2023). Auteur : Hamza Izourane. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Guichet_Automatique_Bancaire_CIH_Bank.jpg
-- toubkal-randonneurs.jpg : Randonneurs sous le Toubkal (2022). Auteur : Kurinurm. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Jebel_Toubkal_and_a_group_of_hikers.jpg
+- toubkal-randonneurs.jpg : Crêtes du massif du Toubkal (2 mai 2024, redimensionnée à 1 920 × 1 440 px). Auteur : SimonKing74. Licence : CC0 1.0. Source : https://commons.wikimedia.org/wiki/File:My_Toubkal.jpg
 - gare-routiere-tata.jpg : Gare routière de Tata (2022). Auteur : Grahamcole. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Bus_Station_in_Tata,_Morocco.jpg
 - chefchaouen-fontaine.jpg : Fontaine de la place El Haouta, Chefchaouen (2025). Auteur : Badr Rachadi. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Fountain-place-el-haouta-in-chefchaouen-morocco.jpg
 - merzouga-caravane.jpg : Caravane de dromadaires dans les dunes, Merzouga (2022). Auteur : Merzougaloisirs. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Cavalier_de_chameaux_au_passage_dans_une_dune_de_sable_au_Maroc.jpg
