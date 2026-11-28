@@ -118,15 +118,15 @@
   },
   "toubkal": {
     "file": "toubkal-randonneurs.jpg",
-    "credit": "Kurinurm",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jebel_Toubkal_and_a_group_of_hikers.jpg",
+    "credit": "SimonKing74",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:My_Toubkal.jpg",
     "alt": {
-      "fr": "Groupe de randonneurs près du djebel Toubkal",
-      "en": "Group of hikers near Jebel Toubkal",
-      "es": "Grupo de excursionistas cerca del monte Toubkal",
-      "de": "Wandergruppe nahe dem Djebel Toubkal",
-      "ar": "مجموعة من المتنزهين قرب جبل توبقال"
+      "fr": "Crêtes rocheuses et névés du massif du Toubkal",
+      "en": "Rocky ridges and patches of snow in the Toubkal massif",
+      "es": "Crestas rocosas y manchas de nieve en el macizo del Toubkal",
+      "de": "Felsige Grate und Schneefelder im Toubkal-Massiv",
+      "ar": "قمم صخرية وبقع من الثلج في كتلة توبقال الجبلية"
     }
   },
   "ctm-supratours": {
