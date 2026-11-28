@@ -321,7 +321,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | banque-barid-casablanca.jpg | Bertrand SOUBEYRAND | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Al_barid_bank_boulevard_Ghandi_Casablanca.jpg |
 | epargne-bank-al-maghrib-rabat.jpg | auteur non indiqué | CC0 | https://commons.wikimedia.org/wiki/File:Bank_Al-Maghrib,_Rabat.jpg |
 | tram-rabat-sale.jpg | Taha ahha | CC0 | https://commons.wikimedia.org/wiki/File:Tramway_line_Rabat.jpg |
-| gare-rabat-ville.jpg | Boubloub | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rabat_Gare_Ville.jpg |
+| gare-rabat-ville.jpg | CAPTAIN RAJU | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Rabat_Ville_railway_station_in_2026.10.jpg (1er février 2026, redimensionnée à 1 920 × 1 440 px) |
 | consulat-maroc-pontoise.jpg | Chabe01 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Consulat_Maroc_Pontoise_1.jpg |
 | pourboire-jemaa-terrasse.jpg | Jorge Franganillo | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Marrakech_Jemaa_el-Fna_(54269477282).jpg |
 | darija-souk-haddadine.jpg | Petar Milošević | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Oriental_hanging_lanterns._Souk_Haddadine,_Marrakech_Medina_(سوق_الحدادين_مراكش).jpg |

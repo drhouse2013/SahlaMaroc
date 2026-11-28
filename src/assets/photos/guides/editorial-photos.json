@@ -456,15 +456,15 @@
   },
   "world-cup-2030-transport": {
     "file": "gare-rabat-ville.jpg",
-    "credit": "Boubloub",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Rabat_Gare_Ville.jpg",
+    "credit": "CAPTAIN RAJU",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabat_Ville_railway_station_in_2026.10.jpg",
     "alt": {
-      "fr": "Gare de Rabat-Ville",
-      "en": "Rabat Ville railway station",
-      "es": "Estación de Rabat Ville",
-      "de": "Bahnhof Rabat Ville",
-      "ar": "محطة الرباط المدينة"
+      "fr": "Façade de la gare de Rabat-Ville et sa grande verrière voûtée",
+      "en": "Facade of Rabat Ville railway station with its large arched glass roof",
+      "es": "Fachada de la estación de Rabat Ville con su gran cubierta acristalada",
+      "de": "Fassade des Bahnhofs Rabat Ville mit großem gewölbtem Glasdach",
+      "ar": "واجهة محطة الرباط المدينة وسقفها الزجاجي المقوّس"
     }
   },
   "riad-or-hotel": {
