@@ -21,7 +21,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | casablanca-hassan2.jpg | Milamber's portfolio | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg |
 | rabat-oudayas.jpg | Petar Milošević | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Fortifications_of_Rabat,_Kasbah_Udayas_(%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7).jpg |
 | marrakech-jemaa.jpg | Herokk | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg |
-| train-al-boraq.jpg | SpreeTom | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Al_Boraq_Tangier.jpg |
+| train-al-boraq.jpg | NezCassé | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:ONCF_Al_Boraq_1205.jpg (1er février 2026, redimensionnée à 1 920 × 1 280 px) |
 | marhaba-port.jpg | HrAd | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tanger_Med_-_02.JPG |
 | ferry-quai.jpg | Bertrand SOUBEYRAND | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Le_cruise-ferry_Excellent_de_GNV_dans_le_port_de_Tanger_MED_au_Maroc_le_30-10-2023.jpg |
 | fes-medina.jpg | Andrzej Szkopiński | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Fes_El_Bali,_Fes,_Morocco_-_panoramio_(2).jpg |

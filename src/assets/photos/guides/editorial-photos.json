@@ -391,15 +391,15 @@
   },
   "trains": {
     "file": "train-al-boraq.jpg",
-    "credit": "SpreeTom",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Al_Boraq_Tangier.jpg",
+    "credit": "NezCassé",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ONCF_Al_Boraq_1205.jpg",
     "alt": {
-      "fr": "Train Al Boraq à Tanger",
-      "en": "Al Boraq train in Tangier",
-      "es": "Tren Al Boraq en Tánger",
-      "de": "Al-Boraq-Zug in Tanger",
-      "ar": "قطار البراق في طنجة"
+      "fr": "Train Al Boraq sur la ligne à grande vitesse entre Tanger et Kénitra",
+      "en": "Al Boraq train on the high-speed line between Tangier and Kenitra",
+      "es": "Tren Al Boraq en la línea de alta velocidad entre Tánger y Kenitra",
+      "de": "Al-Boraq-Zug auf der Schnellfahrstrecke zwischen Tanger und Kenitra",
+      "ar": "قطار البراق على الخط فائق السرعة بين طنجة والقنيطرة"
     }
   },
   "tram-brt": {
