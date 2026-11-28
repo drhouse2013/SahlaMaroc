@@ -34,7 +34,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | al-hoceima-plage.jpg | Ismailchahab1, recadrée | CC0 | https://commons.wikimedia.org/wiki/File:Al_hoceima_beach.jpg |
 | nador-ville.jpg | Pencil68 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nador_City_Hill.jpg |
 | aeroport-casablanca.jpg | Sharon Hahn Darlin | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Casablanca_Mohammed_V_International_Airport,_Morocco_January_2024_-_Interior.jpg |
-| aeroport-marrakech.jpg | Kevinbeets1995 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Marrakech_Airport.jpg |
+| aeroport-marrakech.jpg | 瑞丽江的河水 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Marrakech_Airport_terminal_1_-_2026-01-31.jpg (31 janvier 2026, redimensionnée à 1 920 × 1 440 px) |
 | aeroport-agadir.jpg | Werner100359 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Agadir_%E2%80%93_Al_Massira_Airport_01.jpg |
 | toubkal-imlil.jpg | Alexander Klink | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Morocco_Toubkal_National_Park_Imlil_Valley.jpg |
 | cascades-ouzoud.jpg | Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Ouzoud_Falls,_Morocco,_20250126_1357_7467.jpg |
