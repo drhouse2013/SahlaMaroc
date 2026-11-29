@@ -317,7 +317,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | stades-rabat-moulay-abdellah.jpg | Reda benkhadra | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Olympic_Stadium,_Rabat_(1).jpg |
 | vols-ryanair-rabat.jpg | CAPTAIN RAJU | CC0 | https://commons.wikimedia.org/wiki/File:Ryanair_(Rabat)_in_2026.02.jpg |
 | riad-patio-dar-el-bacha.jpg | R Prazeres | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Dar_al_Bacha_Marrakesh_DSCF8510.jpg |
-| sante-chu-tanger.jpg | Flaspec | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg |
+| sante-hopital-moulay-youssef-rabat-20260329.jpg | RACHID BAYA | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg |
 | banque-barid-casablanca.jpg | Bertrand SOUBEYRAND | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Al_barid_bank_boulevard_Ghandi_Casablanca.jpg |
 | epargne-bank-al-maghrib-rabat.jpg | auteur non indiqué | CC0 | https://commons.wikimedia.org/wiki/File:Bank_Al-Maghrib,_Rabat.jpg |
 | tram-rabat-sale.jpg | Taha ahha | CC0 | https://commons.wikimedia.org/wiki/File:Tramway_line_Rabat.jpg |
