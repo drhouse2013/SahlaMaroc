@@ -308,7 +308,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 - gare-routiere-tata.jpg : Gare routière de Tata (2022). Auteur : Grahamcole. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Bus_Station_in_Tata,_Morocco.jpg
 - chefchaouen-fontaine.jpg : Fontaine de la place El Haouta, Chefchaouen (2025). Auteur : Badr Rachadi. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Fountain-place-el-haouta-in-chefchaouen-morocco.jpg
 - merzouga-caravane.jpg : Caravane de dromadaires dans les dunes, Merzouga (2022). Auteur : Merzougaloisirs. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Cavalier_de_chameaux_au_passage_dans_une_dune_de_sable_au_Maroc.jpg
-- autoroute-marrakech-agadir.jpg : Autoroute Marrakech-Agadir (2019). Auteur : Abdeaitali. Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:Highway_Marrakech_Agadir_2019.jpg
+- autoroute-timlilt-20251027.jpg : Autoroute près de Timlilt, 27 octobre 2025. Auteur : Timothy A. Gonsalves (Tagooty). Licence : CC BY-SA 4.0. Source : https://commons.wikimedia.org/wiki/File:South_Casablanca_Agadir_Autoroute_Timlilt_Oct25_A7CR_08362.jpg
 
 ## Guides FR (liste 03)
 
