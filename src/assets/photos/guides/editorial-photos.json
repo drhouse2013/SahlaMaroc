@@ -91,16 +91,16 @@
     }
   },
   "transport-apps": {
-    "file": "grand-taxi-inezgane.jpg",
-    "credit": "MustaSensei",
+    "file": "petit-taxi-mohammedia-20250805.jpg",
+    "credit": "L. Vadillo - MaLéPhotoSpain",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grand_Taxi_Morocco_Inzgane.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20250805_MOHAMMEDIA_(3)-1.jpg",
     "alt": {
-      "fr": "Grand taxi à Inezgane",
-      "en": "Grand taxi in Inezgane",
-      "es": "Gran taxi en Inezgane",
-      "de": "Sammeltaxi in Inezgane",
-      "ar": "سيارة أجرة كبيرة في إنزكان"
+      "fr": "Petit taxi vert circulant devant des palmiers à Mohammedia",
+      "en": "Green petit taxi driving past palm trees in Mohammedia",
+      "es": "Petit taxi verde circulando junto a palmeras en Mohammedia",
+      "de": "Grünes Petit Taxi vor Palmen in Mohammedia",
+      "ar": "سيارة أجرة صغيرة خضراء تمر أمام أشجار النخيل في المحمدية"
     }
   },
   "cash-atms": {
