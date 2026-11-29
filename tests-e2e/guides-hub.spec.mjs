@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 
 // Lot 0 : hub Guides (parcours, filtres, recherche) et outils d'article (partage, impression, parcours).
 const HUBS = { fr: 'guides', en: 'guides', ar: 'adilla' };
+const FIRST_RETURN_GUIDE = '/fr/retour-definitif-maroc-mre-guide';
 
 test.describe('hub Guides', () => {
   for (const lang of Object.keys(HUBS)) {
@@ -9,7 +10,9 @@ test.describe('hub Guides', () => {
       const errors = [];
       page.on('pageerror', (e) => errors.push(e.message));
       await page.goto(`/${lang}/${HUBS[lang]}`);
-      if (lang !== 'ar') await expect(page.locator('[data-journeys] > li').first()).toBeVisible();
+      const journeyCards = page.locator('[data-guides-hub] section').filter({ has: page.locator('a:has(img):has(h3)') }).first();
+      await expect(journeyCards.locator('a:has(img):has(h3)')).toHaveCount(4);
+      await expect(journeyCards.locator('a').first()).toBeVisible();
       const total = await page.locator('[data-guide]').count();
       expect(total).toBeGreaterThan(0);
 
@@ -47,11 +50,7 @@ test.describe('hub Guides', () => {
 
 test.describe('page guide', () => {
   test('partage, impression et navigation de parcours', async ({ page }) => {
-    await page.goto('/fr/guides');
-    const first = page.locator('[data-journeys] > li').first().locator('ol a').first();
-    await page.locator('[data-journeys] > li').first().locator('summary').click();
-    const href = await first.getAttribute('href');
-    await page.goto(href);
+    await page.goto(FIRST_RETURN_GUIDE);
     const wa = page.locator('[data-article-actions] a[href^="https://wa.me/"]');
     await expect(wa).toBeVisible();
     expect(decodeURIComponent(await wa.getAttribute('href'))).toContain('/fr/');
@@ -66,18 +65,14 @@ test.describe('page guide', () => {
   });
 
   test('sans champs facultatifs : ni « En bref » ni FAQ vides', async ({ page }) => {
-    await page.goto('/fr/guides');
-    const href = await page.locator('[data-journeys] > li').first().locator('ol a').first().getAttribute('href');
-    await page.goto(href);
+    await page.goto(FIRST_RETURN_GUIDE);
     const faq = await page.locator('[data-faq]').count();
     const ld = await page.locator('script[type="application/ld+json"]').allInnerTexts();
     expect(ld.some((x) => x.includes('FAQPage'))).toBe(faq > 0);
   });
 
   test('impression : navigation, partage et pied masqués', async ({ page }) => {
-    await page.goto('/fr/guides');
-    const href = await page.locator('[data-journeys] > li').first().locator('ol a').first().getAttribute('href');
-    await page.goto(href);
+    await page.goto(FIRST_RETURN_GUIDE);
     await page.emulateMedia({ media: 'print' });
     await expect(page.locator('[data-article-actions]')).toBeHidden();
     await expect(page.locator('footer').first()).toBeHidden();
