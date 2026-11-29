@@ -528,3 +528,5 @@ spots/zagora-timbuktu-sign-2026.jpg : Cesar.mx22, CC BY-SA 4.0 ; prise le 21 mar
 - `daam-sakane-sidi-rbat-20251026.jpg` — Timothy A. Gonsalves, CC BY-SA 4.0. Bâtiment résidentiel à Sidi R’bat (Souss-Massa), 26 octobre 2025. Original 5542 × 3117 px réduit à 1680 px de large. Source : https://commons.wikimedia.org/wiki/File:Building_Sidi_Rabat_Morocco_Oct25_A7CR_08100.jpg
 
 - `spots/errachidia-ouled-chaker-oasis-20241228.jpg` — Jorge Franganillo, CC BY 2.0. Palmeraie d’Ouled Chaker, 28 décembre 2024. Original 5312 × 2988 px réduit à 1680 px de large. Source : https://commons.wikimedia.org/wiki/File:Ziz_Valley_(54243669083).jpg
+
+- `spots/larache-kasbah-gate-20241107.jpg` : porte de la Casbah de Larache, 7 novembre 2024 (EXIF). Ideophagous, CC BY-SA 4.0. Original 4080 × 3060 px redimensionné à 1920 × 1440 px. [Source](https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%82%D8%B5%D8%A8%D8%A9%D8%8C_%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B4.jpg).
