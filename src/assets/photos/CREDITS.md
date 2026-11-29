@@ -332,7 +332,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | retraite-plage-dakhla.jpg | Tbo47 | CC0 | https://commons.wikimedia.org/wiki/File:Dakhla,_Maroc.jpg |
 | assurance-voyage-ram.jpg | Acroterion | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Royal_Air_Maroc_Boeing_787-8_CN-RGC_MD3.jpg |
 | permis-autoroute-2025.jpg | Timothy A. Gonsalves | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:South_Casablanca_Agadir_Autoroute_Timlilt_Oct25_A7CR_08362.jpg |
-| construire-chantier-casa.jpg | Bengt Nyman | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Casablanca_NZ7_3857_(40167825473).jpg |
+| construire-chantier-sidi-rbat-20251026.jpg | Timothy A. Gonsalves (Tagooty) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Building_Construction_Sidi_Rabat_Morocco_Oct25_A7CR_08110.jpg |
 | cdm2030-stade-moulay-abdellah.jpg | Reda benkhadra | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Moulay_Abdellah_Stadium.jpg |
 | cout-vie-etal-legumes.jpg | مصطفى ملو | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:A_greengrocer_displays_vegetables_in_Morocco.jpg |
 | credit-immeubles-casa.jpg | Philip Mallis | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Four-storey_white_apartment_and_commercial_buildings_on_Boulevard_Mohammed_V_in_Casablanca,_Morocco_(54875688339).jpg |

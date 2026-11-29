@@ -195,16 +195,16 @@
     }
   },
   "build-house": {
-    "file": "construire-chantier-casa.jpg",
-    "credit": "Bengt Nyman",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Casablanca_NZ7_3857_(40167825473).jpg",
+    "file": "construire-chantier-sidi-rbat-20251026.jpg",
+    "credit": "Timothy A. Gonsalves (Tagooty)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Building_Construction_Sidi_Rabat_Morocco_Oct25_A7CR_08110.jpg",
     "alt": {
-      "fr": "Chantier de construction à Casablanca",
-      "en": "Construction site in Casablanca",
-      "es": "Obra en Casablanca",
-      "de": "Baustelle in Casablanca",
-      "ar": "ورشة بناء في الدار البيضاء"
+      "fr": "Étage en parpaings en cours de construction sur une maison à Sidi R’bat",
+      "en": "Concrete-block upper storey under construction on a house in Sidi R’bat",
+      "es": "Planta de bloques de hormigón en construcción sobre una casa de Sidi R’bat",
+      "de": "Obergeschoss aus Betonsteinen im Bau auf einem Haus in Sidi R’bat",
+      "ar": "طابق علوي من الطوب الإسمنتي قيد البناء فوق منزل في سيدي رباط"
     }
   },
   "daam-sakane": {
