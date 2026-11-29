@@ -4,6 +4,10 @@
 
 ### Essaouira : Dar Sultan (`essaouira/dar-sultan`)
 
+Le [Bulletin officiel nº 6926, arrêté 2369.20](https://mjcs.gov.ma/wp-content/uploads/2022/01/BO_6926_Ar.pdf) inscrit le palais d’Essaouira au patrimoine national. Il renvoie à un plan annexé à l’original de l’arrêté. L’identification et les conditions d’accès des ruines restent à confirmer avant de publier un itinéraire ou une photo.
+
+Le fort du Bordj El Berod est un lieu distinct sur la plage de Diabat, au sud de l’embouchure de l’oued Ksob. [Repères de terrain et référence à l’inventaire du patrimoine](https://essaouira.org/visiter/monuments/diabat-village-bordj).
+
 Requêtes : Wikimedia « "Diabat" "palace" » ; Openverse/Unsplash/Pexels « "Diabat" "palace" ».
 
 | Fournisseur | Photographe | Date déclarée | Licence déclarée | Original | Page photo | Aperçu | Description du fournisseur | Lieu exact confirmé |
