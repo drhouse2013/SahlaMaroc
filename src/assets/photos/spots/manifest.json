@@ -2335,6 +2335,18 @@
     "credit": "JBPedia, CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:One_of_the_towers_of_the_Taroudant_wall.jpg"
   },
+  "larache/kasbah": {
+    "file": "larache-kasbah-gate-20241107.jpg",
+    "alt": {
+      "fr": "Arc en brique de la porte de la Casbah dans la médina de Larache",
+      "en": "Brick arch of the Kasbah gate in Larache medina",
+      "es": "Arco de ladrillo de la puerta de la Alcazaba en la medina de Larache",
+      "de": "Backsteinbogen des Kasbah-Tors in der Medina von Larache",
+      "ar": "قوس باب القصبة المبني بالآجر في المدينة العتيقة بالعرائش"
+    },
+    "credit": "Ideophagous, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%82%D8%B5%D8%A8%D8%A9%D8%8C_%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B4.jpg"
+  },
   "larache/medina": {
     "file": "larache-medina.jpg",
     "alt": {
