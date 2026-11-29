@@ -156,16 +156,16 @@
     }
   },
   "amo-health-return-mre": {
-    "file": "sante-chu-tanger.jpg",
-    "credit": "Flaspec",
+    "file": "sante-hopital-moulay-youssef-rabat-20260329.jpg",
+    "credit": "RACHID BAYA",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg",
     "alt": {
-      "fr": "Vue générale du centre hospitalier universitaire de Tanger",
-      "en": "General view of Tangier University Hospital",
-      "es": "Vista general del hospital universitario de Tánger",
-      "de": "Gesamtansicht des Universitätsklinikums Tanger",
-      "ar": "منظر عام للمركز الاستشفائي الجامعي بطنجة"
+      "fr": "Façade du centre hospitalier Moulay Youssef à Rabat",
+      "en": "Facade of Moulay Youssef Hospital in Rabat",
+      "es": "Fachada del hospital Moulay Youssef de Rabat",
+      "de": "Fassade des Krankenhauses Moulay Youssef in Rabat",
+      "ar": "واجهة المركز الاستشفائي مولاي يوسف في الرباط"
     }
   },
   "travel-insurance-compare-mre": {
@@ -299,16 +299,16 @@
     }
   },
   "health-travellers": {
-    "file": "sante-chu-tanger.jpg",
-    "credit": "Flaspec",
+    "file": "sante-hopital-moulay-youssef-rabat-20260329.jpg",
+    "credit": "RACHID BAYA",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg",
     "alt": {
-      "fr": "Vue générale du centre hospitalier universitaire de Tanger",
-      "en": "General view of Tangier University Hospital",
-      "es": "Vista general del hospital universitario de Tánger",
-      "de": "Gesamtansicht des Universitätsklinikums Tanger",
-      "ar": "منظر عام للمركز الاستشفائي الجامعي بطنجة"
+      "fr": "Façade du centre hospitalier Moulay Youssef à Rabat",
+      "en": "Facade of Moulay Youssef Hospital in Rabat",
+      "es": "Fachada del hospital Moulay Youssef de Rabat",
+      "de": "Fassade des Krankenhauses Moulay Youssef in Rabat",
+      "ar": "واجهة المركز الاستشفائي مولاي يوسف في الرباط"
     }
   },
   "internet-coworking": {
