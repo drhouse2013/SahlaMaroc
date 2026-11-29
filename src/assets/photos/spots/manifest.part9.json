@@ -1,4 +1,16 @@
 {
+ "agadir/loubnane-mosque": {
+  "file": "agadir-loubnane-minaret.jpg",
+  "alt": {
+   "fr": "Sommet du minaret de la mosquée Loubnane à Agadir, orné de motifs géométriques",
+   "en": "Top of the minaret at Agadir’s Loubnane Mosque, decorated with geometric patterns",
+   "es": "Parte superior del minarete de la mezquita Loubnane de Agadir, decorada con motivos geométricos",
+   "de": "Spitze des Minaretts der Loubnane-Moschee in Agadir mit geometrischen Mustern",
+   "ar": "قمة مئذنة مسجد لبنان في أكادير مزينة بزخارف هندسية"
+  },
+  "credit": "Ashraf, Unsplash License",
+  "source": "https://unsplash.com/photos/minaret-with-intricate-geometric-tile-patterns-9W_wFOR9Rcw"
+ },
  "el-jadida/sidi-bouzid": {
   "file": "el-jadida-sidi-bouzid.jpg",
   "alt": {
