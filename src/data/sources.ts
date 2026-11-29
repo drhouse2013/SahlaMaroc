@@ -11,6 +11,8 @@ export interface OfficialSource {
 }
 
 export const SOURCES: Record<string, OfficialSource> = {
+  'casatramway-fares': { url: 'https://www.casatramway.ma/ticket-abonnement/nos-offres', name: { fr: 'Casatramway et Casabusway — titres et tarifs', en: 'Casatramway and Casabusway — tickets and fares', es: 'Casatramway y Casabusway — billetes y tarifas', de: 'Casatramway und Casabusway — Fahrkarten und Tarife', ar: 'ترامواي وباصواي الدار البيضاء — التذاكر والتعريفات' } },
+  'rabat-tram-fares': { url: 'https://www.tram-way.ma/fr/ticket-et-infractions/', name: { fr: 'Tramway Rabat-Salé — billets et validité', en: 'Rabat-Salé Tramway — tickets and validity', es: 'Tranvía de Rabat-Salé — billetes y validez', de: 'Straßenbahn Rabat–Salé — Fahrkarten und Gültigkeit', ar: 'ترامواي الرباط وسلا — التذاكر وصلاحيتها' } },
   'peace-corps-darija': { url: 'https://files.peacecorps.gov/multimedia/audio/languagelessons/morocco/MO_Arabic_Language_Lessons.pdf', name: { fr: 'Peace Corps Maroc — cours de darija', en: 'Peace Corps Morocco — Moroccan Arabic lessons', es: 'Peace Corps Marruecos — lecciones de árabe marroquí', de: 'Peace Corps Marokko — Darija-Sprachkurs', ar: 'هيئة السلام في المغرب — دروس الدارجة المغربية' } },
   'morocco-constitution': { url: 'https://maroc.ma/sites/default/files/2024-10/constitution_du_1er_juillet_2011.pdf', name: { fr: 'Constitution du Maroc — langues officielles, article 5', en: 'Moroccan Constitution — official languages, Article 5', es: 'Constitución marroquí — lenguas oficiales, artículo 5', de: 'Marokkanische Verfassung — Amtssprachen, Artikel 5', ar: 'دستور المغرب — اللغات الرسمية، الفصل الخامس' } },
   'france-morocco-advice': { url: 'https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-informations-utiles', name: { fr: 'France Diplomatie — Maroc, informations utiles', en: 'France Diplomatie — Morocco travel information', es: 'France Diplomatie — información para viajar a Marruecos', de: 'France Diplomatie — Reiseinformationen für Marokko', ar: 'الخارجية الفرنسية — معلومات السفر إلى المغرب' } },
@@ -41,6 +43,7 @@ export const SOURCES: Record<string, OfficialSource> = {
 /** Organismes à afficher pour un guide précis (prioritaires sur ceux du thème) */
 export const ARTICLE_SOURCES: Record<string, string[]> = {
   hammam: ['onmt'],
+  'tram-brt': ['casatramway-fares', 'rabat-tram-fares'],
   'darija-phrases': ['peace-corps-darija', 'morocco-constitution'],
   'moroccan-food': ['onmt', 'unesco-couscous', 'who-food'],
   etiquette: ['france-morocco-advice', 'fcdo-morocco-advice', 'canada-morocco-advice', 'onmt'],
