@@ -117,6 +117,15 @@ fs.readFileSync(path.join(ROOT, 'docs', 'FACTS.csv'), 'utf8').split(/\r?\n/).fil
 });
 
 for (const w of warnings) console.warn('⚠️ ', w);
+const photoRoot = path.join(ROOT, 'src', 'assets', 'photos');
+const editorialPhotos = JSON.parse(fs.readFileSync(path.join(photoRoot, 'guides', 'editorial-photos.json'), 'utf8'));
+for (const [key, { file }] of Object.entries(editorialPhotos)) {
+  // guidePhotos.ts only imports JPEG files directly inside src/assets/photos.
+  if (typeof file !== 'string' || !/^[^/\\]+\.jpg$/.test(file) || !fs.statSync(path.join(photoRoot, file), { throwIfNoEntry: false })?.isFile()) {
+    errors.push(`editorial-photos.json: missing guide photograph for ${key}: ${file}`);
+  }
+}
+
 for (const x of errors) console.error('❌', x);
 console.log(`\n${entries.length} fichiers contrôlés · ${errors.length} erreur(s) · ${warnings.length} avertissement(s)`);
 process.exit(errors.length ? 1 : 0);
