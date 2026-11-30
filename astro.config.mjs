@@ -30,7 +30,8 @@ const HREFLANG = {
 };
 
 export default defineConfig({
-  cacheDir: './.astro-cache',
+  // Vercel preserves .vercel/cache between builds. GitHub Actions restores .astro-cache.
+  cacheDir: process.env.VERCEL === '1' ? './.vercel/cache/astro' : './.astro-cache',
   // Domaine canonique : voir site.config.mjs (variable d'environnement SITE_URL).
   site: SITE_URL,
 
