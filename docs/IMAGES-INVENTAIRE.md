@@ -251,7 +251,7 @@
 |---|---|---|---|---|---|
 | Médina de Tétouan | `spots/tetouan-medina.jpg` | Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Medina_de_Tetouan_Nov2020_054.jpg> | vérifiée | CC BY-SA 4.0 |
 | Musée ethnographique de Bab El Okla | `spots/tetouan-bab-okla-2024.jpg` | Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%B9%D9%82%D9%84%D8%A9_4%D8%8C_%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_%D8%A8%D8%AA%D8%B7%D9%88%D8%A7%D9%86.jpg> | vérifiée | CC BY-SA 4.0 |
-| Musée archéologique | `spots/tetouan-archaeological-museum.jpg` | Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_T%C3%A9touan_MedinaStories_09112020_007.jpg> | vérifiée | CC BY-SA 4.0 |
+| Musée archéologique | `spots/tetouan-archaeological-museum-2026.jpg` | Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A_%D9%84%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A_%D8%A8%D8%AA%D8%B7%D9%88%D8%A7%D9%86_%D9%84%D9%8A%D9%84%D8%A7%D9%8B.jpg> | vérifiée | CC BY-SA 4.0 |
 | Musée d’art moderne | `spots/tetouan-modern-art.jpg` | Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:%D9%85%D8%B1%D9%83%D8%B2_%D8%AA%D8%B7%D9%88%D8%A7%D9%86_%D9%84%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB.jpg> | vérifiée | CC BY-SA 4.0 |
 | Palais royal et Méchouar | `spots/tetouan-royal-palace.jpg` | Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Tetouan_Morocco_%C2%A9_03.jpg> | vérifiée | CC BY-SA 3.0 |
 | Jardin Riad Al Ochak | — (« Photo à venir ») | — | — | placeholder | — |
