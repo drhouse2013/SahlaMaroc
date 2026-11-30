@@ -18,6 +18,7 @@
   --tpl-forest: #0b3d2e;
   --tpl-forest-deep: #06261d;
   --tpl-terracotta: #b53a1a;
+  --tpl-search-highlight: #c04f1a;
   --tpl-rust: #8f2b12;
   --tpl-gold: #d9a441;
   --tpl-sand: #f7f0e8;
@@ -240,7 +241,7 @@ details[open] > .tpl-nav__chevron svg { transform: rotate(180deg); }
   padding-inline: 18px;
   border: 0;
   border-radius: 25px;
-  background: linear-gradient(#d86b2c, #963211);
+  background: linear-gradient(var(--tpl-search-highlight), #963211);
   color: #fff;
   font-size: 12px;
   font-weight: 700;
