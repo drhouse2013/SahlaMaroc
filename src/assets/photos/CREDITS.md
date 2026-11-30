@@ -140,6 +140,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | spots/tetouan-bab-okla.jpg | Ideophagous | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%B9%D9%82%D9%84%D8%A9_4%D8%8C_%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_%D8%A8%D8%AA%D8%B7%D9%88%D8%A7%D9%86.jpg |
 | spots/tetouan-tannery-2026.jpg | Dahbi fatima zahrae (réduite de 4 000 à 3 840 px) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Historic_Tanneries_and_Traditional_Leather_Tanning_Vats_in_Tetouan,_Morocco.jpg |
 | spots/tetouan-archaeological-museum.jpg | Yamen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_T%C3%A9touan_MedinaStories_09112020_007.jpg |
+| spots/tetouan-archaeological-museum-2026.jpg | Dahbi fatima zahrae (22 octobre 2026, recadrage 1 868 × 1 401 px) | CC BY-SA 4.0 | https://commons.wikimedia.org/?curid=202168374 |
 | spots/tetouan-modern-art.jpg | Ideophagous | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D9%85%D8%B1%D9%83%D8%B2_%D8%AA%D8%B7%D9%88%D8%A7%D9%86_%D9%84%D9%84%D9%81%D9%86_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB.jpg |
 | spots/meknes-bab-mansour.jpg | Moleskine, recadrée 4:3 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Bab_Mansour_in_Meknes1732.jpg |
 | spots/meknes-lahdim.jpg | Werner100359 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Meknes_(2020)_06.jpg |
