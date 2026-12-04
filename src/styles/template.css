@@ -1104,3 +1104,14 @@ html[lang="ar"] .tpl-guide__checks span {
 @media (max-width: 1023px) {
   .notebook:not([open]) { display: none; }
 }
+
+.home-shell > .tpl-tools { margin-block-start: 18px; }
+.home-shell > .tpl-tools + .tpl-features { margin-block-start: 18px; }
+.tpl-checklist__actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px; margin-inline-start: auto; }
+.tpl-checklist__actions .tpl-checklist__link { margin: 0; white-space: normal; }
+@media (max-width: 900px) {
+  .tpl-checklist__actions { margin-inline-start: 0; }
+}
+@media (max-width: 650px) {
+  .tpl-checklist__actions { grid-column: 2; }
+}

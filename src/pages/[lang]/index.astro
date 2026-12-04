@@ -5,7 +5,6 @@ import Hero from '../../components/home/Hero.astro';
 import FeatureCards from '../../components/home/FeatureCards.astro';
 import ToolsRow from '../../components/home/ToolsRow.astro';
 import GuidesRow from '../../components/home/GuidesRow.astro';
-import Destinations from '../../components/home/Destinations.astro';
 import ChecklistBanner from '../../components/home/ChecklistBanner.astro';
 import EditorNote from '../../components/home/EditorNote.astro';
 import Newsletter from '../../components/Newsletter.astro';
@@ -26,13 +25,12 @@ const homeSeo: Record<Locale, [string, string]> = {"fr":["Maroc : guides MRE, vo
 <BaseLayout lang={lang} title={homeSeo[lang][0]} description={homeSeo[lang][1]} alternates={allLocalesAlternates(homePath)} switchTargets={allLocalesTargets(homePath)} jsonLd={[websiteJsonLd(lang, Astro.site, t('site.description')), organizationJsonLd(Astro.site)]}>
   <div class="home-shell">
     <Hero lang={lang} />
-    <FeatureCards lang={lang} />
     <ToolsRow lang={lang} />
+    <FeatureCards lang={lang} />
     <GuidesRow lang={lang} />
-    <Destinations lang={lang} />
     <ChecklistBanner lang={lang} />
     <EditorNote lang={lang} />
-    <Newsletter lang={lang} />
+    <Newsletter lang={lang} showPdf={false} />
     <div class="tpl-section"><AdSlot type="banner" lang={lang} /></div>
   </div>
 </BaseLayout>
