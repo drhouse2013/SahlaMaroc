@@ -222,6 +222,7 @@ Sources : Wikimedia Commons (licences vérifiées via l'API), Pexels.
 | spots/dakhla-national-park.jpg | HaytemBouchri93 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:A_big_male_Addax_showing_as_the_power_of_his_horns.jpg |
 | spots/dakhla-dragon-island.jpg | Nomadz | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Windsurfer_in_front_of_Dragon_Island_at_Dakhla,_March_2009.jpg |
 | spots/dakhla-beach.jpg | Tbo47 | CC0 | https://commons.wikimedia.org/wiki/File:Plage_pr%C3%A8s_de_Dakhla_2.jpg |
+| spots/dakhla-la-sarga.jpg | Tbo47 | CC0 1.0 (recadrage) | https://commons.wikimedia.org/wiki/File:Plage_pr%C3%A8s_de_Dakhla.jpg |
 | spots/el-jadida-deauville-plage.jpg | Reda benkhadra | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:El_Jadida_Beach.jpg |
 | spots/el-jadida-assumption-church.jpg | Sharon Hahn Darlin | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:El_Jadida,_Morocco_%F0%9F%87%B2%F0%9F%87%A6_-_Church_of_the_Assumption_Oct_2023.jpg |
 | spots/el-jadida-municipal-theatre.jpg | Reda benkhadra | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Afifi.jpg |
