@@ -1,5 +1,5 @@
 ---
-/** Barre de navigation basse (mobile et tablette) : Accueil, Guides, Rechercher, Outils. */
+/** Barre de navigation basse (mobile et tablette) : Accueil, Recherche, Outils et Carnet. */
 import Icon from './Icon.astro';
 import type { IconName } from '../data/icons';
 import { useTranslations, type Locale } from '../i18n';
@@ -10,24 +10,28 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 const path = Astro.url.pathname;
 const tools = (await getPageUrl(lang, 'calculators')) ?? homePath(lang);
-const items: { href: string; label: string; icon: IconName; search?: boolean }[] = [
+const items: { href: string; label: string; icon: IconName; search?: boolean; notebook?: boolean }[] = [
   { href: homePath(lang), label: t('nav.home'), icon: 'home' },
-  { href: hubPath(lang, 'guides'), label: t('nav.guides'), icon: 'book' },
   { href: hubPath(lang, 'search'), label: t('nav.search'), icon: 'search', search: true },
   { href: tools, label: t('nav.tools'), icon: 'calculator' },
+  { href: '', label: { fr: 'Mon carnet', en: 'My notebook', es: 'Mi cuaderno', de: 'Mein Reiseheft', ar: 'دفتري' }[lang], icon: 'bookmark', notebook: true },
 ];
 ---
-<nav class="no-print fixed inset-x-0 bottom-0 z-40 border-t border-[var(--line)] bg-[var(--surface-2)] pb-[env(safe-area-inset-bottom)] lg:hidden" aria-label={t('nav.mobile')}>
+<nav class="tpl-mobile-nav no-print fixed inset-x-0 bottom-0 z-40 border-t border-[var(--line)] bg-[var(--surface-2)] pb-[env(safe-area-inset-bottom)] lg:hidden" aria-label={t('nav.mobile')}>
   <ul class="mx-auto grid max-w-lg grid-cols-4">
     {items.map((it) => {
       const current = it.href === path;
       return (
         <li class="min-w-0">
-          <a href={it.href} data-search-open={it.search ? '' : undefined} aria-current={current ? 'page' : undefined}
+          {it.notebook ? (
+            <button type="button" data-notebook-open class="flex min-h-14 w-full flex-col items-center justify-center gap-0.5 text-xs font-semibold muted">
+              <Icon name={it.icon} class="size-5" /><span>{it.label}</span>
+            </button>
+          ) : <a href={it.href} data-search-open={it.search ? '' : undefined} aria-current={current ? 'page' : undefined}
             class="flex min-h-14 min-w-0 flex-col items-center justify-center gap-0.5 text-[0.75rem] font-semibold muted aria-[current=page]:text-[var(--text)] aria-[current=page]:[box-shadow:inset_0_2px_0_var(--accent)]">
             <Icon name={it.icon} class="size-5" />
             <span class="max-w-full truncate px-1">{it.label}</span>
-          </a>
+          </a>}
         </li>
       );
     })}
