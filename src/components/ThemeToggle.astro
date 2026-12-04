@@ -1,8 +1,9 @@
 ---
 /** Choix explicite : suivre le système, utiliser le clair ou utiliser le sombre. */
+import Icon from './Icon.astro';
 import type { Locale } from '../i18n';
-interface Props { lang: Locale; class?: string; row?: boolean }
-const { lang, class: cls = '', row = false } = Astro.props;
+interface Props { lang: Locale; class?: string; row?: boolean; compact?: boolean }
+const { lang, class: cls = '', row = false, compact = false } = Astro.props;
 const labels = {
   fr: { label: 'Thème', system: 'Système', light: 'Clair', dark: 'Sombre' },
   en: { label: 'Theme', system: 'System', light: 'Light', dark: 'Dark' },
@@ -13,7 +14,8 @@ const labels = {
 ---
 <label class:list={[row ? 'flex w-full items-center gap-3 px-3 py-2.5 text-sm' : 'items-center', !row && !/(^|\s)(hidden|flex)\b/.test(cls) && 'inline-flex', cls]}>
   <span class:list={[!row && 'sr-only']}>{labels.label}</span>
-  <select data-theme-select aria-label={labels.label} class:list={['min-h-10 cursor-pointer rounded-full border border-[var(--line-strong)] bg-[var(--surface)] py-2 ps-3 pe-7 text-xs font-medium text-[var(--text)]', row && 'ms-auto']}>
+  {compact && <Icon name="moon" class="size-4" />}
+  <select data-theme-select aria-label={labels.label} class:list={['min-h-10 cursor-pointer rounded-full border border-[var(--line-strong)] bg-[var(--surface)] py-2 ps-3 pe-7 text-xs font-medium text-[var(--text)]', row && 'ms-auto', compact && 'tpl-header-theme__select']}>
     <option value="system" selected>{labels.system}</option>
     <option value="light">{labels.light}</option>
     <option value="dark">{labels.dark}</option>

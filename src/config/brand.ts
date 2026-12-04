@@ -7,7 +7,8 @@ import type { Locale } from '../i18n';
 
 export const BRAND_CONFIG = {
   /** Nom actuel affiché */
-  name: 'Sahla Maroc',
+  name: 'Morocco Kit',
+  headerLogo: '/assets/logos/logo-symbol.svg',
   shortName: 'Sahla',
   suffix: 'Maroc',
 
