@@ -1,6 +1,6 @@
 ---
-title: "Sahla Morocco methodology"
-description: "How Sahla Morocco chooses sources, dates information, builds its calculators and labels estimates."
+title: "Morocco Kit methodology"
+description: "How Morocco Kit chooses sources, dates information, builds its calculators and labels estimates."
 slug: "methodology"
 translationKey: "methodology"
 lang: "en"

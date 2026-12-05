@@ -1,17 +1,17 @@
 ---
-title: "À propos de Sahla Maroc"
-description: "Qui écrit Sahla Maroc, pour qui, comment nous vérifions l'information, comment nous gagnons de l'argent et comment nous contacter."
+title: "À propos de Morocco Kit"
+description: "Qui écrit Morocco Kit, pour qui, comment nous vérifions l'information, comment nous gagnons de l'argent et comment nous contacter."
 slug: "a-propos"
 translationKey: "about"
 lang: "fr"
 updatedDate: 2026-10-08
 ---
 
-**Sahla Maroc — le guide pratique du Maroc pour les MRE et les voyageurs.** *Sahla* veut dire « facile » en darija : notre mission est de rendre le Maroc simple à comprendre et à pratiquer.
+**Morocco Kit — le guide pratique du Maroc pour les MRE et les voyageurs.** *Sahla* veut dire « facile » en darija : notre mission est de rendre le Maroc simple à comprendre et à pratiquer.
 
 ## Qui écrit ?
 
-Sahla Maroc est écrit par **Yassine**, installé près de Casablanca. Je parle darija, français et anglais. J'écris les guides que j'aurais aimé donner à des amis venus de l'étranger dès leur premier jour.
+Morocco Kit est écrit par **Yassine**, installé près de Casablanca. Je parle darija, français et anglais. J'écris les guides que j'aurais aimé donner à des amis venus de l'étranger dès leur premier jour.
 
 ## Pour qui ?
 

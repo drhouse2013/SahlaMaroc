@@ -1,22 +1,24 @@
 #!/usr/bin/env node
 /**
- * Réécrit les liens internes des traductions (es, de, ar) vers les slugs traduits.
+ * Réécrit les liens internes des traductions publiques vers les slugs traduits.
  *
  * Principe : on écrit/relit une traduction avec des liens "canoniques" vers la version anglaise
  * (ex. [guide](/en/ferry-to-morocco-guide)). Ce script remplace chaque lien par la version de la
  * même langue, grâce au `translationKey`. Si la page n'existe pas encore dans la langue cible,
  * le lien reste sur l'anglais (page toujours valide).
  *
- *   node tools/relink-translations.mjs            # es, de, ar
- *   node tools/relink-translations.mjs es         # une seule langue
+ *   node tools/relink-translations.mjs            # fr, ar
+ *   node tools/relink-translations.mjs ar         # une seule langue
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { PUBLIC_LOCALES } from '../site.config.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const ALL = ['en', 'fr', 'es', 'de', 'ar'];
-const targets = process.argv.slice(2).length ? process.argv.slice(2) : ['es', 'de', 'ar'];
+const ALL = PUBLIC_LOCALES;
+const requested = process.argv.slice(2);
+const targets = requested.length ? requested.filter((lang) => ALL.includes(lang)) : ALL.filter((lang) => lang !== 'en');
 
 const files = [];
 for (const collection of ['articles', 'pages']) {

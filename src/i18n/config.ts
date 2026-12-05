@@ -2,15 +2,16 @@
  * i18n — source unique de vérité pour les langues du site.
  * Ajouter une langue = l'ajouter ici + créer src/i18n/ui/<code>.json + l'ajouter à astro.config.mjs.
  */
-import { INDEXABLE_LOCALES as INDEXABLE } from '../../site.config.mjs';
+import { DEFAULT_LOCALE, INDEXABLE_LOCALES, PUBLIC_LOCALES } from '../../site.config.mjs';
 
-export const LOCALES = ['en', 'fr', 'es', 'de', 'ar'] as const;
-export type Locale = (typeof LOCALES)[number];
-export const DEFAULT_LOCALE: Locale = 'en';
+export type PublicLocale = 'fr' | 'en' | 'ar';
+export const LOCALES: readonly PublicLocale[] = PUBLIC_LOCALES;
+// Les tables historiques de slugs et de contenus partagés conservent leur forme.
+export type Locale = PublicLocale | 'es' | 'de';
+export { DEFAULT_LOCALE, INDEXABLE_LOCALES };
 
 /** Langues ouvertes à l'indexation (voir site.config.mjs) */
-export const INDEXABLE_LOCALES = INDEXABLE as Locale[];
-export const isIndexable = (lang: Locale) => INDEXABLE_LOCALES.includes(lang);
+export const isIndexable = (lang: Locale) => (INDEXABLE_LOCALES as readonly Locale[]).includes(lang);
 
 interface LocaleMeta {
   /** Nom natif affiché dans le sélecteur */
@@ -35,7 +36,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   ar: { label: 'العربية', flag: '🇲🇦', dir: 'rtl', hreflang: 'ar', intl: 'ar-MA-u-nu-latn', og: 'ar_MA' },
 };
 
-export function isLocale(value: unknown): value is Locale {
+export function isLocale(value: unknown): value is PublicLocale {
   return typeof value === 'string' && (LOCALES as readonly string[]).includes(value);
 }
 

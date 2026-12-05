@@ -1,6 +1,6 @@
 ---
-title: "السياسة التحريرية لـ Sahla Morocco"
-description: "المبادئ التحريرية لـ Sahla Morocco: الاستقلالية والدقة والتحديث والإعلانات والروابط التابعة ومعالجة الأخطاء."
+title: "السياسة التحريرية لـ Morocco Kit"
+description: "المبادئ التحريرية لـ Morocco Kit: الاستقلالية والدقة والتحديث والإعلانات والروابط التابعة ومعالجة الأخطاء."
 slug: "siyasat-al-tahrir"
 translationKey: "editorial-policy"
 lang: "ar"

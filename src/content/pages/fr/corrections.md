@@ -1,6 +1,6 @@
 ---
 title: "Corrections et mises à jour"
-description: "Comment signaler une erreur sur Sahla Maroc, ce que nous faisons ensuite et où consulter les corrections importantes."
+description: "Comment signaler une erreur sur Morocco Kit, ce que nous faisons ensuite et où consulter les corrections importantes."
 slug: "corrections-et-mises-a-jour"
 translationKey: "corrections"
 lang: "fr"

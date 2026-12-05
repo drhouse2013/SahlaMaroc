@@ -25,11 +25,11 @@ interface Props {
 
 const { lang, title, description, alternates, image, imageAlt, type = 'website', noindex = false, jsonLd = [], publishedTime, modifiedTime } = Astro.props;
 const site = Astro.site;
-const canonical = absoluteUrl(Astro.url.pathname, site);
+const canonical = absoluteUrl(Astro.url.pathname === '/' ? `/${DEFAULT_LOCALE}` : Astro.url.pathname, site);
 const ogImage = absoluteUrl(image ?? '/og-default.png', site);
 const fullTitle = buildTitle(title, lang);
 const ogTitle = title ?? brandName(lang);
-const xDefault = alternates[DEFAULT_LOCALE] ?? alternates[lang];
+const xDefault = alternates[DEFAULT_LOCALE];
 const hasAlternates = Object.keys(alternates).length > 1;
 ---
 

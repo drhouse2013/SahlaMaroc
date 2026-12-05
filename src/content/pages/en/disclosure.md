@@ -1,13 +1,13 @@
 ---
 title: "Affiliate disclosure and advertising"
-description: "How Sahla Morocco makes money: affiliate links and advertising at no extra cost to you, and how we stay independent."
+description: "How Morocco Kit makes money: affiliate links and advertising at no extra cost to you, and how we stay independent."
 slug: "affiliate-disclosure"
 translationKey: "disclosure"
 lang: "en"
 updatedDate: 2026-10-08
 ---
 
-Sahla Morocco is free. To fund the research and the hosting, we earn money in two ways:
+Morocco Kit is free. To fund the research and the hosting, we earn money in two ways:
 
 1. **Affiliate links.** When you book or buy through certain links (for example Booking.com, GetYourGuide, Viator, Airalo, Wise, SafetyWing or DiscoverCars), we may earn a commission. **The price for you is the same.** These links are flagged as sponsored to search engines (`rel="sponsored"`) and open in a new tab.
 2. **Advertising** served by Google AdSense, clearly labelled “Advertisement”.

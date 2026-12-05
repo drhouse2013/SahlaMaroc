@@ -46,7 +46,7 @@ export async function getEntryAlternates(entry: Entry): Promise<Alternates> {
   const pool: Entry[] = entry.collection === 'articles' ? await getArticles() : await getPages();
   const alt: Alternates = {};
   for (const e of pool) {
-    if (e.data.translationKey === entry.data.translationKey && !e.data.machineTranslated && isIndexable(e.data.lang)) {
+    if (e.data.translationKey === entry.data.translationKey && !e.data.draft && !e.data.machineTranslated && isIndexable(e.data.lang) && !('noindex' in e.data && e.data.noindex)) {
       alt[e.data.lang] = entryPath(e.data.lang, e.data.slug);
     }
   }

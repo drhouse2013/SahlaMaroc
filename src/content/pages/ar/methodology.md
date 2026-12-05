@@ -1,6 +1,6 @@
 ---
-title: "منهجية Sahla Morocco"
-description: "كيف يختار Sahla Morocco مصادره، ويؤرخ المعلومات، ويبني حاسباته، ويُعلن عن التقديرات."
+title: "منهجية Morocco Kit"
+description: "كيف يختار Morocco Kit مصادره، ويؤرخ المعلومات، ويبني حاسباته، ويُعلن عن التقديرات."
 slug: "manhajiyya"
 translationKey: "methodology"
 lang: "ar"

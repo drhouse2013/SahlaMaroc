@@ -1,6 +1,6 @@
 ---
 title: "Politique de confidentialité"
-description: "Quelles données Sahla Maroc collecte (formulaires, newsletter, statistiques), comment AdSense et l'affiliation utilisent des cookies, et vos droits."
+description: "Quelles données Morocco Kit collecte (formulaires, newsletter, statistiques), comment AdSense et l'affiliation utilisent des cookies, et vos droits."
 slug: "confidentialite"
 translationKey: "privacy"
 lang: "fr"

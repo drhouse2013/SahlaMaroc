@@ -1,6 +1,6 @@
 ---
 title: "Mentions légales"
-description: "Éditeur, hébergeur, contact et statut du site Sahla Maroc, avec renvoi vers la confidentialité, les conditions et l'affiliation."
+description: "Éditeur, hébergeur, contact et statut du site Morocco Kit, avec renvoi vers la confidentialité, les conditions et l'affiliation."
 slug: "mentions-legales"
 translationKey: "legal-notice"
 noindex: true

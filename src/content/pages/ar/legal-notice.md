@@ -1,6 +1,6 @@
 ---
 title: "الإشعارات القانونية"
-description: "الناشر والاستضافة والاتصال وصفة موقع Sahla Morocco، مع روابط إلى الخصوصية وشروط الاستخدام والإفصاح عن الشراكات التابعة."
+description: "الناشر والاستضافة والاتصال وصفة موقع Morocco Kit، مع روابط إلى الخصوصية وشروط الاستخدام والإفصاح عن الشراكات التابعة."
 slug: "al-ishaarat-al-qanuniyya"
 translationKey: "legal-notice"
 noindex: true

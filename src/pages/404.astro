@@ -1,13 +1,12 @@
 ---
 /**
- * 404 : servie automatiquement par Vercel/Netlify pour toute URL inconnue (langue inconnue => anglais).
- * Pour /fr/…, /es/…, /de/…, /ar/… le script charge la variante localisée /404-<lang>/ (interface complète, RTL inclus).
+ * 404 : repli français. Sous /en ou /ar, le script charge la variante localisée.
  */
 import NotFound from '../components/NotFound.astro';
-import { LOCALES } from '../i18n';
-const others = LOCALES.filter((l) => l !== 'en');
+import { DEFAULT_LOCALE, LOCALES } from '../i18n';
+const others = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
 ---
-<NotFound lang="en" />
+<NotFound lang={DEFAULT_LOCALE} />
 <script is:inline define:vars={{ others }}>
   (function () {
     var l = location.pathname.split('/')[1];

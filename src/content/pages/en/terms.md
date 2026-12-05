@@ -1,13 +1,13 @@
 ---
 title: "Terms of use"
-description: "Sahla Morocco terms of use: informational nature of the content, calculator estimates, external links and intellectual property."
+description: "Morocco Kit terms of use: informational nature of the content, calculator estimates, external links and intellectual property."
 slug: "terms"
 translationKey: "terms"
 lang: "en"
 updatedDate: 2026-10-08
 ---
 
-By using Sahla Morocco you accept the terms below.
+By using Morocco Kit you accept the terms below.
 
 ## Informational content
 
@@ -35,7 +35,7 @@ Do not use the site to compromise its security or operation, or to send abusive 
 
 ## Liability
 
-To the extent permitted by law, Sahla Morocco is not liable for damages resulting from the use of, or inability to use, the site.
+To the extent permitted by law, Morocco Kit is not liable for damages resulting from the use of, or inability to use, the site.
 
 ## Changes
 
