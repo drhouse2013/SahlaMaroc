@@ -1,6 +1,7 @@
 import { jsPDF } from 'jspdf';
 import type { Locale } from '../i18n';
 
+import { getBrandName } from '../config/brand';
 import { PDF_WORDS } from './notebookPdfLabels';
 
 type SavedPage = { path: string; title: string };
@@ -15,14 +16,15 @@ export function createNotebookPdf(entries: SavedPage[], locale: Locale, origin: 
   pdf.addFileToVFS('Amiri-Regular.ttf', font);
   pdf.addFont('Amiri-Regular.ttf', 'Amiri', 'normal');
   pdf.setLanguage(locale);
-  pdf.setProperties({ title: labels[4] + ' - Sahla Maroc', author: 'Sahla Maroc', subject: labels[5] });
+  const brand = getBrandName();
+  pdf.setProperties({ title: `${labels[4]} - ${brand}`, author: brand, subject: labels[5] });
   const text = (value: string | string[], y: number, size: number, color = '#173f38', arabic = rtl) => {
     pdf.setFont('Amiri', 'normal'); pdf.setFontSize(size); pdf.setTextColor(color); pdf.setR2L(false);
     pdf.text(value, arabic ? right : margin, y, { align: arabic ? 'right' : 'left', lineHeightFactor: 1.4, isInputVisual: false, isInputRtl: arabic, isOutputVisual: true, isOutputRtl: false });
   };
   const heading = (first: boolean) => {
     pdf.setR2L(false); pdf.setFont('helvetica', 'normal'); pdf.setFontSize(11); pdf.setTextColor('#173f38');
-    pdf.text('SAHLA MAROC', margin, 18);
+    pdf.text(brand.toUpperCase(), margin, 18);
     pdf.setDrawColor('#b36c4b'); pdf.setLineWidth(0.5); pdf.line(margin, 23, right, 23);
     if (first) {
       text(labels[4], 40, 27);

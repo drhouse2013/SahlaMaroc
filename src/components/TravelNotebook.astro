@@ -39,6 +39,7 @@ ar:['تنزيل نصوص الأدلة','نسخة مؤرخة من نصوص الأ
 <script>
 import type { Locale } from '../i18n';
 import { buildOfflineGuides } from '../utils/offlineGuides';
+import { getBrandName } from '../config/brand';
 import { savedNotebookCities, type NotebookCity } from '../utils/notebookCities';
 type SavedPage={path:string;title:string};
 document.querySelectorAll<HTMLDetailsElement>('[data-notebook]').forEach(root=>{
@@ -68,7 +69,7 @@ const labels=JSON.parse(root.dataset.offline??'[]') as string[];
 const escape=(value:string)=>value.replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]!));
 const locale=root.dataset.locale??'fr';
 const rows=entries.map(entry=>`<li><a href="${escape(new URL(entry.path,location.origin).href)}">${escape(entry.title)}</a><small>${escape(new URL(entry.path,location.origin).href)}</small></li>`).join('');
-const html=`<!doctype html><html lang="${escape(locale)}" dir="${locale==='ar'?'rtl':'ltr'}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(words[0])} — Sahla Maroc</title><style>body{margin:0;background:#f5f1e8;color:#153d34;font:17px/1.6 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:48px 24px}h1{font:2.5rem/1.15 Georgia,serif}ol{padding-inline-start:24px}li{padding:20px 0;border-bottom:1px solid #c9d3c8}a{color:inherit;font-weight:600}small{display:block;overflow-wrap:anywhere;color:#53665e;margin-top:8px}@media print{body{background:white}li{break-inside:avoid}}</style><main><p>Sahla Maroc</p><h1>${escape(words[0])}</h1><p>${escape(labels[1])}</p><ol>${rows}</ol></main></html>`;
+const html=`<!doctype html><html lang="${escape(locale)}" dir="${locale==='ar'?'rtl':'ltr'}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(words[0])} — ${escape(getBrandName())}</title><style>body{margin:0;background:#f5f1e8;color:#153d34;font:17px/1.6 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:48px 24px}h1{font:2.5rem/1.15 Georgia,serif}ol{padding-inline-start:24px}li{padding:20px 0;border-bottom:1px solid #c9d3c8}a{color:inherit;font-weight:600}small{display:block;overflow-wrap:anywhere;color:#53665e;margin-top:8px}@media print{body{background:white}li{break-inside:avoid}}</style><main><p>${escape(getBrandName())}</p><h1>${escape(words[0])}</h1><p>${escape(labels[1])}</p><ol>${rows}</ol></main></html>`;
 offerDownload(new Blob([html],{type:'text/html;charset=utf-8'}),'sahla-maroc-carnet.html',labels[0],[...entries]);
 });
 root.querySelector('[data-notebook-print]')?.addEventListener('click',()=>{if(!entries.length)return;root.open=true;document.body.classList.add('notebook-printing');const cleanup=()=>{document.body.classList.remove('notebook-printing');window.removeEventListener('afterprint',cleanup)};window.addEventListener('afterprint',cleanup);window.print();setTimeout(cleanup,60000)});
