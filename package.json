@@ -16,7 +16,7 @@
     "prebuild": "node tools/raster.mjs",
     "predev": "node tools/raster.mjs",
     "check:content": "node tools/check-content.mjs",
-    "check:dist": "node tools/check-dist.mjs && node tools/check-stay-pages.mjs",
+    "check:dist": "node tools/check-dist.mjs && node tools/check-stay-pages.mjs && node tools/check-i18n-dist.mjs",
     "images:inventory": "node tools/images-inventory.mjs",
     "images:candidates": "node tools/fetch-place-photos.mjs",
     "test:e2e": "playwright test",

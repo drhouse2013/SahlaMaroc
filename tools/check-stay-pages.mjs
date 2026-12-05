@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 // Checks generated route structure. Editorial accuracy and visual quality require separate review.
-const roots = { fr: 'villes', en: 'cities', es: 'ciudades', de: 'staedte', ar: 'mudun' };
+const roots = { fr: 'villes', en: 'cities', ar: 'mudun' };
 const rows = [];
 const errors = [];
 for (const [lang, root] of Object.entries(roots)) {

@@ -6,6 +6,7 @@
  */
 import { Image } from 'astro:assets';
 import Icon from '../Icon.astro';
+import HomeShortcuts from './HomeShortcuts.astro';
 import heroPanorama from '../../assets/template/hero-reference-20261117.png';
 import { useTranslations, type Locale } from '../../i18n';
 import { hubPath } from '../../utils/i18n';
@@ -21,7 +22,6 @@ const copy = {
     intro: ['Guides pratiques, démarches, investissement, voyage et outils pour les Marocains du ', 'monde', ' et tous les voyageurs.'],
     placeholder: 'Rechercher un guide, une démarche, une ville…',
     cta: 'Rechercher',
-    benefits: ['Guides fiables', 'Outils pratiques', 'Spécial MRE', '100% Gratuit'],
     photo: 'Illustration panoramique du Maroc au coucher du soleil',
   },
   en: {
@@ -29,7 +29,6 @@ const copy = {
     intro: ['Practical guides, paperwork, investing, travel and tools for Moroccans ', 'abroad', ' and every visitor.'],
     placeholder: 'Search a guide, a procedure, a city…',
     cta: 'Search',
-    benefits: ['Trusted guides', 'Practical tools', 'Built for MREs', '100% free'],
     photo: 'Panoramic illustration of Morocco at sunset',
   },
   es: {
@@ -37,7 +36,6 @@ const copy = {
     intro: ['Guías prácticas, trámites, inversión, viajes y herramientas para los marroquíes ', 'en el mundo', ' y todos los viajeros.'],
     placeholder: 'Buscar una guía, un trámite, una ciudad…',
     cta: 'Buscar',
-    benefits: ['Guías fiables', 'Herramientas prácticas', 'Para la diáspora', '100% gratis'],
     photo: 'Ilustración panorámica de Marruecos al atardecer',
   },
   de: {
@@ -45,7 +43,6 @@ const copy = {
     intro: ['Praktische Ratgeber, Formalitäten, Investieren, Reisen und Rechner für Marokkaner ', 'im Ausland', ' und alle Reisenden.'],
     placeholder: 'Ratgeber, Formalität oder Stadt suchen…',
     cta: 'Suchen',
-    benefits: ['Verlässliche Ratgeber', 'Praktische Rechner', 'Für Marokkaner im Ausland', '100 % kostenlos'],
     photo: 'Panoramaillustration von Marokko bei Sonnenuntergang',
   },
   ar: {
@@ -53,13 +50,11 @@ const copy = {
     intro: ['أدلة عملية وإجراءات واستثمار وسفر وأدوات لمغاربة ', 'العالم', ' ولجميع الزوار.'],
     placeholder: 'ابحث عن دليل أو إجراء أو مدينة…',
     cta: 'ابحث',
-    benefits: ['أدلة موثوقة', 'أدوات عملية', 'لمغاربة العالم', '100٪ مجانًا'],
     photo: 'رسم بانورامي للمغرب عند الغروب',
   },
 }[lang];
 
 const searchUrl = hubPath(lang, 'search');
-const benefitIcons = ['book', 'zap', 'users', 'shield'] as const;
 ---
 
 {lang === 'ar' ? <ArabicHomeHero /> : (
@@ -83,15 +78,7 @@ const benefitIcons = ['book', 'zap', 'users', 'shield'] as const;
       <input type="search" name="q" placeholder={copy.placeholder} aria-label={t('nav.search')} required />
       <button type="submit">{copy.cta}</button>
     </form>
-    <div class="tpl-benefits">
-      {copy.benefits.map((label, i) => (
-        <span class="tpl-benefit">
-          <Icon name={benefitIcons[i]} class="size-5" />
-          <span>{label}</span>
-          {i < copy.benefits.length - 1 && <i aria-hidden="true"></i>}
-        </span>
-      ))}
-    </div>
+    <HomeShortcuts lang={lang} />
   </div>
 </section>
 )}

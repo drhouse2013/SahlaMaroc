@@ -1,6 +1,6 @@
 ---
 title: "التصحيحات والتحديثات"
-description: "كيف تُبلغ عن خطأ في Sahla Morocco، وماذا نفعل بعد ذلك، وأين تجد التصحيحات المهمة."
+description: "كيف تُبلغ عن خطأ في Morocco Kit، وماذا نفعل بعد ذلك، وأين تجد التصحيحات المهمة."
 slug: "tasihat"
 translationKey: "corrections"
 lang: "ar"

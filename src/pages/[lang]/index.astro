@@ -5,34 +5,33 @@ import Hero from '../../components/home/Hero.astro';
 import FeatureCards from '../../components/home/FeatureCards.astro';
 import ToolsRow from '../../components/home/ToolsRow.astro';
 import GuidesRow from '../../components/home/GuidesRow.astro';
-import Destinations from '../../components/home/Destinations.astro';
 import ChecklistBanner from '../../components/home/ChecklistBanner.astro';
 import EditorNote from '../../components/home/EditorNote.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import AdSlot from '../../components/AdSlot.astro';
-import { LOCALES, useTranslations, type Locale } from '../../i18n';
+import { DEFAULT_LOCALE, LOCALES, useTranslations, type Locale } from '../../i18n';
 import { allLocalesAlternates, allLocalesTargets, homePath } from '../../utils/i18n';
 import { organizationJsonLd, websiteJsonLd } from '../../utils/seo';
 
 export function getStaticPaths() {
-  return LOCALES.map((lang) => ({ params: { lang } }));
+  return LOCALES.map((lang) => ({ params: { lang }, props: { lang } }));
 }
 
-const lang = Astro.params.lang as Locale;
+interface Props { lang?: Locale }
+const { lang = DEFAULT_LOCALE } = Astro.props;
 const t = useTranslations(lang);
 const homeSeo: Record<Locale, [string, string]> = {"fr":["Maroc : guides MRE, voyages et calculateurs gratuits","Préparez votre retour ou votre voyage au Maroc : guides pratiques, ferries, démarches, immobilier et calculateurs gratuits pour MRE et voyageurs."],"en":["Morocco travel guides, MRE advice & free calculators","Plan your Morocco trip or return home with practical guides, ferry information, property advice and free calculators for MREs and visitors."],"es":["Marruecos: guías, diáspora y calculadoras gratuitas","Prepara tu viaje o regreso a Marruecos: guías prácticas, ferris, trámites, vivienda y calculadoras gratuitas para la diáspora y los visitantes."],"de":["Marokko: Reiseführer, MRE-Tipps & kostenlose Rechner","Planen Sie Ihre Reise oder Rückkehr nach Marokko: praktische Guides, Fähren, Formalitäten, Immobilien und kostenlose Rechner für MRE und Besucher."],"ar":["المغرب: أدلة عملية لمغاربة العالم والزوار وحاسبات مجانية","خطط لرحلتك أو عودتك إلى المغرب مع أدلة عملية حول العبّارات والإجراءات والعقار وحاسبات مجانية لمغاربة العالم والزوار."]};
 ---
 
-<BaseLayout lang={lang} title={homeSeo[lang][0]} description={homeSeo[lang][1]} alternates={allLocalesAlternates(homePath)} switchTargets={allLocalesTargets(homePath)} jsonLd={[websiteJsonLd(lang, Astro.site, t('site.description')), organizationJsonLd(Astro.site)]}>
+<BaseLayout lang={lang} noindex={Astro.url.pathname === '/'} title={homeSeo[lang][0]} description={homeSeo[lang][1]} alternates={allLocalesAlternates(homePath)} switchTargets={allLocalesTargets(homePath)} jsonLd={[websiteJsonLd(lang, Astro.site, t('site.description')), organizationJsonLd(Astro.site)]}>
   <div class="home-shell">
     <Hero lang={lang} />
-    <FeatureCards lang={lang} />
     <ToolsRow lang={lang} />
+    <FeatureCards lang={lang} />
     <GuidesRow lang={lang} />
-    <Destinations lang={lang} />
     <ChecklistBanner lang={lang} />
     <EditorNote lang={lang} />
-    <Newsletter lang={lang} />
+    <Newsletter lang={lang} showPdf={false} />
     <div class="tpl-section"><AdSlot type="banner" lang={lang} /></div>
   </div>
 </BaseLayout>

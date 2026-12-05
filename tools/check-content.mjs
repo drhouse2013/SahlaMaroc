@@ -12,12 +12,13 @@
  * Sort avec le code 1 s'il y a au moins une erreur (les avertissements ne bloquent pas).
  */
 import fs from 'node:fs';
+import { PUBLIC_LOCALES } from '../site.config.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const LANGS = ['en', 'fr', 'es', 'de', 'ar'];
+const LANGS = PUBLIC_LOCALES;
 // TODO/FIXME/TBD : sensibles à la casse (« todo » existe en espagnol) ; les autres marqueurs ne le sont pas.
 const PLACEHOLDER = /\b(TODO|FIXME|TBD)\b|\b(lorem ipsum|à compléter|a completar|coming soon)\b|XXXX|\[\.\.\.\]/;
 const PLACEHOLDER_CI = /\b(lorem ipsum|à compléter|coming soon)\b/i;

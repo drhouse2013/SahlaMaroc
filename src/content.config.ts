@@ -27,7 +27,7 @@ const base = {
 };
 
 const articles = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/articles' }),
+  loader: glob({ pattern: LOCALES.map((locale) => `${locale}/**/*.{md,mdx}`), base: './src/content/articles' }),
   schema: ({ image }) =>
     z.object({
       ...base,
@@ -66,7 +66,7 @@ const articles = defineCollection({
 });
 
 const pages = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/pages' }),
+  loader: glob({ pattern: LOCALES.map((locale) => `${locale}/**/*.{md,mdx}`), base: './src/content/pages' }),
   schema: z.object({
     ...base,
     updatedDate: z.coerce.date().optional(),
@@ -81,7 +81,7 @@ const pages = defineCollection({
  * `related` = translationKey de guides (liens vers les guides + encadré « Nouveautés liées » dans chaque guide).
  */
 const news = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
+  loader: glob({ pattern: LOCALES.map((locale) => `${locale}/**/*.md`), base: './src/content/news' }),
   schema: z.object({
     title: z.string().max(70, 'Titre : 70 caractères max'),
     summary: z.string().min(50).max(300),

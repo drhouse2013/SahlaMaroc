@@ -4,17 +4,18 @@
  * colonnes de liens (guides par thème, explorer, confiance, mentions) et langues.
  */
 import Logo from './Logo.astro';
+import { BRAND_CONFIG } from '../config/brand';
 import { brandName } from '../utils/seo';
 import { INVEST_HUB } from '../data/paths';
 import { LOCALES, LOCALE_META, useTranslations, type Locale } from '../i18n';
 import { CATEGORIES } from '../i18n/categories';
-import { categoryPath, getActiveCategories, getPageUrl, homePath, hubPath, rssPath } from '../utils/i18n';
+import { categoryPath, getActiveCategories, getPageUrl, homePath, hubPath, rssPath, type Alternates } from '../utils/i18n';
 
-interface Props { lang: Locale }
-const { lang } = Astro.props;
+interface Props { lang: Locale; targets?: Alternates }
+const { lang, targets = {} } = Astro.props;
 const t = useTranslations(lang);
 const brand = brandName(lang);
-const brandTail = brand.split(' ')[1] ?? '';
+const [brandHead, ...brandTail] = brand.split(' ');
 const page = async (key: string) => getPageUrl(lang, key);
 const active = await getActiveCategories(lang);
 const seal = { fr: 'Guides & ressources vérifiées', en: 'Guides & checked resources', es: 'Guías y recursos verificados', de: 'Ratgeber & geprüfte Quellen', ar: 'أدلة ومصادر موثوقة' }[lang];
@@ -53,19 +54,22 @@ const isFrench = lang === 'fr';
   <div class="tpl-footer__inner">
     <div class="tpl-footer__brand">
       <a href={homePath(lang)} aria-label={`${brand} — ${t('nav.home')}`}>
-        {isFrench ? (
-          <img src="/assets/logos/logo-horizontal-clair.svg" alt={brand} width="435" height="92" loading="lazy" />
-        ) : (
-          <span class="tpl-footer__wordmark"><Logo class="h-9 w-8" /><span dir="ltr">Sahla <span>{brandTail}</span></span></span>
-        )}
+        <span class="tpl-footer__wordmark">
+          {isFrench ? <img src={BRAND_CONFIG.headerLogo} alt="" width="38" height="39" loading="lazy" /> : <Logo class="h-9 w-8" />}
+          <span dir="ltr">{brandHead} <span>{brandTail.join(' ')}</span></span>
+        </span>
       </a>
       <p>{t('footer.tagline')}</p>
       <span class="tpl-footer__seal">{seal}</span>
       <ul class="tpl-footer__langs">
         {LOCALES.map((code) => (
           <li>
-            <a href={`/${code}`} hreflang={LOCALE_META[code].hreflang} lang={LOCALE_META[code].hreflang} aria-current={code === lang ? 'true' : undefined}>
-              {LOCALE_META[code].label}
+            <a href={targets[code] ?? homePath(code)} hreflang={LOCALE_META[code].hreflang}
+              data-lang-link={code} data-lang-equivalent={targets[code] ? 'true' : 'false'}
+              aria-current={code === lang ? 'true' : undefined}>
+              <span class="sr-only" lang={code}>{LOCALE_META[code].label} · </span>
+              <span lang={code}>{code.toUpperCase()}</span>
+              {!targets[code] && <span class="sr-only"> · {t('nav.home')}</span>}
             </a>
           </li>
         ))}

@@ -4,7 +4,7 @@
  * =================================================================
  * Usage :
  *   npm run translate -- src/content/articles/en/best-sim-card-esim-morocco.mdx
- *   npm run translate -- src/content/articles/en/xxx.mdx --to fr,es --provider openai
+ *   npm run translate -- src/content/articles/en/xxx.mdx --to fr,ar --provider openai
  *   npm run translate -- --all            # traduit tous les articles EN sans traduction
  *   npm run translate -- --all --force    # écrase les traductions existantes
  *   npm run translate -- <fichier> --provider mock   # test hors-ligne, sans clé API
@@ -29,9 +29,9 @@ import matter from 'gray-matter';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const CONTENT_DIRS = ['src/content/articles', 'src/content/pages'];
-const ALL_TARGETS = ['fr', 'es', 'de', 'ar'];
-const DEEPL_LANG = { fr: 'FR', es: 'ES', de: 'DE', ar: 'AR' };
-const LANG_NAME = { fr: 'French', es: 'Spanish', de: 'German', ar: 'Modern Standard Arabic' };
+const ALL_TARGETS = ['fr', 'ar'];
+const DEEPL_LANG = { fr: 'FR', ar: 'AR' };
+const LANG_NAME = { fr: 'French', ar: 'Modern Standard Arabic' };
 
 // ---------------------------------------------------------------- CLI
 await loadDotEnv();

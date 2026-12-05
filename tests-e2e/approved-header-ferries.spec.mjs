@@ -1,8 +1,9 @@
 import {test,expect} from '@playwright/test';
 import {readFileSync,readdirSync} from 'node:fs';
 import path from 'node:path';
+import { PUBLIC_LOCALES } from '../site.config.mjs';
 
-const langs=['fr','en','es','de','ar'];
+const langs=PUBLIC_LOCALES;
 const widths=[360,390,430,768,901,950,1024,1080,1081,1320,1321,1366,1440,1920];
 const ferryRoutes=Object.fromEntries(langs.map(lang=>{
  const dir=path.join('src/content/pages',lang);
@@ -28,7 +29,7 @@ for(const lang of langs){
     await summary.focus();await page.keyboard.press('Enter');
     await expect(summary.locator('..')).toHaveAttribute('open','');
     await page.keyboard.press('Escape');await expect(summary.locator('..')).not.toHaveAttribute('open','');
-    if(theme==='light'&&process.env.SAHLA_REVIEW_OUTPUT&&((lang==='fr'&&[1024,1366].includes(width))||(lang==='de'&&width===1024))){
+    if(theme==='light'&&process.env.SAHLA_REVIEW_OUTPUT&&((lang==='fr'&&[1024,1366].includes(width))||(lang==='ar'&&width===1024))){
      await page.evaluate(()=>Promise.race([Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,3000))]));
      await page.screenshot({path:path.join(process.env.SAHLA_REVIEW_OUTPUT,`apres-${lang}-${width}.png`),animations:'disabled'});
     }

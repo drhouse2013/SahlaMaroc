@@ -5,6 +5,9 @@
  * - Mobile et autres langues : panneau vert éditable (photo littorale, motif doré, texte traduit).
  */
 import Icon from '../Icon.astro';
+import { checklistPdfPath } from '../../config/site';
+import { checklistPdfExists } from '../../utils/pdf';
+import { useTranslations } from '../../i18n';
 import { hubPath } from '../../utils/i18n';
 import type { Locale } from '../../i18n';
 
@@ -19,16 +22,12 @@ const copy = {
   ar: { title: 'قوائم جاهزة للاستخدام', text: ['العودة، الاستقرار، شراء العقار، السفر…', 'لا تنسَ شيئًا مع قوائمنا الكاملة.'], link: 'شاهد القوائم' },
 }[lang];
 
-const useExact = lang === 'fr';
+const hasPdf = checklistPdfExists(lang);
+const t = useTranslations(lang);
 const checklistsUrl = hubPath(lang, 'checklists');
 ---
 
-<section class:list={['tpl-checklist', useExact && 'tpl-checklist--exact']} aria-labelledby="checklists-banner-title">
-  {useExact && (
-    <a class="tpl-checklist__exact" href={checklistsUrl} aria-label={`${copy.title} — ${copy.link}`}>
-      <img src="/assets/cards/ref/checklist-banner.png" alt={`${copy.title}. ${copy.text[0]} ${copy.text[1]} ${copy.link}.`} width="1312" height="80" loading="lazy" />
-    </a>
-  )}
+<section class="tpl-checklist" aria-labelledby="checklists-banner-title">
   <div class="tpl-checklist__editable">
     <div class="tpl-checklist__photo" aria-hidden="true"></div>
     <div class="tpl-checklist__ornament" aria-hidden="true"></div>
@@ -37,6 +36,9 @@ const checklistsUrl = hubPath(lang, 'checklists');
       <h2 id="checklists-banner-title">{copy.title}</h2>
       <p>{copy.text[0]}<br />{copy.text[1]}</p>
     </div>
-    <a class="tpl-checklist__link" href={checklistsUrl}>{copy.link} <Icon name="arrowRight" class="size-3.5 rtl:-scale-x-100" /></a>
+    <div class="tpl-checklist__actions">
+      <a class="tpl-checklist__link" href={checklistsUrl}>{copy.link} <Icon name="arrowRight" class="size-3.5 rtl:-scale-x-100" /></a>
+      {hasPdf && <a class="tpl-checklist__link" href={checklistPdfPath(lang)} download data-track="checklist_pdf_download" data-track-label={`home:${lang}`}><Icon name="file" class="size-4" />{t('newsletter.pdfDownload')}</a>}
+    </div>
   </div>
 </section>

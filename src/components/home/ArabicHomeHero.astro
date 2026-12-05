@@ -5,12 +5,12 @@
  */
 import { Image } from 'astro:assets';
 import Icon from '../Icon.astro';
+import HomeShortcuts from './HomeShortcuts.astro';
 import heroPanorama from '../../assets/template/hero-reference-20261117.png';
 import { hubPath } from '../../utils/i18n';
 
 const searchUrl = hubPath('ar', 'search');
-const benefitIcons = ['book', 'zap', 'users', 'shield'] as const;
-const benefits = ['أدلة موثوقة', 'أدوات عملية', 'لمغاربة العالم', '100٪ مجانًا'];
+
 ---
 
 <section class="ar-home-hero-lock" dir="rtl" lang="ar" aria-labelledby="ar-home-title">
@@ -33,15 +33,7 @@ const benefits = ['أدلة موثوقة', 'أدوات عملية', 'لمغار�
       <input type="search" name="q" placeholder="ابحث عن دليل أو إجراء أو مدينة…" aria-label="بحث" required />
       <button type="submit">ابحث</button>
     </form>
-    <div class="ar-home-hero-lock__benefits">
-      {benefits.map((label, i) => (
-        <span class="ar-home-hero-lock__benefit">
-          <Icon name={benefitIcons[i]} class="size-5" />
-          <span>{label}</span>
-          {i < benefits.length - 1 && <i aria-hidden="true"></i>}
-        </span>
-      ))}
-    </div>
+    <HomeShortcuts lang="ar" />
   </div>
 </section>
 

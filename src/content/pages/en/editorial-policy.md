@@ -1,6 +1,6 @@
 ---
-title: "Sahla Morocco editorial policy"
-description: "Sahla Morocco's editorial principles: independence, accuracy, updates, advertising, affiliation and handling of errors."
+title: "Morocco Kit editorial policy"
+description: "Morocco Kit's editorial principles: independence, accuracy, updates, advertising, affiliation and handling of errors."
 slug: "editorial-policy"
 translationKey: "editorial-policy"
 lang: "en"

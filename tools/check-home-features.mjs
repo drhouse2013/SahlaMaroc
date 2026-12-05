@@ -1,10 +1,11 @@
 import { chromium } from '@playwright/test';
 import { writeFile } from 'node:fs/promises';
+import { PUBLIC_LOCALES } from '../site.config.mjs';
 const browser = await chromium.launch({ executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH });
 const base = process.env.PLAYWRIGHT_BASE_URL ?? 'http://127.0.0.1:4333';
 const results=[];
 try {
- for(const width of [390,768,1448]) for(const lang of ['fr','en','es','de','ar']) {
+ for(const width of [390,768,1448]) for(const lang of PUBLIC_LOCALES) {
   const page=await browser.newPage({viewport:{width,height:1086},reducedMotion:'reduce'});
   await page.goto(`${base}/${lang}/`,{waitUntil:'networkidle'});
   await page.evaluate(()=>document.fonts.ready);

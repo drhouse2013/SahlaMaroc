@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /** Après build : npm run check:dist
- * - aucune URL es/de/ar dans dist/sitemap-*.xml ;
+ * - aucune URL es/de dans dist/sitemap-*.xml ;
  * - chaque hreflang (sitemaps) pointe vers une page existante dans dist/. */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,11 +22,11 @@ for (const f of files) {
   const xml = fs.readFileSync(path.join(DIST, f), 'utf8');
   for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
     urls++;
-    if (/^\/(es|de|ar)(\/|$)/.test(new URL(m[1]).pathname)) errors.push(`${f}: URL non indexée ${m[1]}`);
+    if (/^\/(es|de)(\/|$)/.test(new URL(m[1]).pathname)) errors.push(`${f}: URL non indexée ${m[1]}`);
   }
   for (const m of xml.matchAll(/hreflang="([^"]+)"\s+href="([^"]+)"/g)) {
     hrefs++;
-    if (/^(es|de|ar)\b/i.test(m[1])) errors.push(`${f}: hreflang ${m[1]} présent`);
+    if (/^(es|de)\b/i.test(m[1])) errors.push(`${f}: hreflang ${m[1]} présent`);
     if (checked.has(m[2])) continue;
     checked.add(m[2]);
     if (!exists(m[2])) errors.push(`${f}: hreflang ${m[1]} vers page absente ${m[2]}`);

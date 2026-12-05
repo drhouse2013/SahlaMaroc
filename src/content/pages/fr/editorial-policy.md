@@ -1,6 +1,6 @@
 ---
-title: "Politique éditoriale de Sahla Maroc"
-description: "Principes éditoriaux de Sahla Maroc : indépendance, exactitude, mises à jour, publicité, affiliation et traitement des erreurs."
+title: "Politique éditoriale de Morocco Kit"
+description: "Principes éditoriaux de Morocco Kit : indépendance, exactitude, mises à jour, publicité, affiliation et traitement des erreurs."
 slug: "politique-editoriale"
 translationKey: "editorial-policy"
 lang: "fr"

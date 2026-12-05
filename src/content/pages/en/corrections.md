@@ -1,6 +1,6 @@
 ---
 title: "Corrections and updates"
-description: "How to report a mistake on Sahla Morocco, what we do next and where to find significant corrections."
+description: "How to report a mistake on Morocco Kit, what we do next and where to find significant corrections."
 slug: "corrections"
 translationKey: "corrections"
 lang: "en"

@@ -1,13 +1,13 @@
 ---
 title: "Conditions d'utilisation"
-description: "Conditions d'utilisation de Sahla Maroc : nature informative du contenu, estimations des calculateurs, liens externes et propriété intellectuelle."
+description: "Conditions d'utilisation de Morocco Kit : nature informative du contenu, estimations des calculateurs, liens externes et propriété intellectuelle."
 slug: "conditions-utilisation"
 translationKey: "terms"
 lang: "fr"
 updatedDate: 2026-10-08
 ---
 
-En utilisant Sahla Maroc, vous acceptez les conditions ci-dessous.
+En utilisant Morocco Kit, vous acceptez les conditions ci-dessous.
 
 ## Contenu informatif
 
@@ -35,7 +35,7 @@ N'utilisez pas le site pour porter atteinte à sa sécurité ou à son fonctionn
 
 ## Responsabilité
 
-Dans la mesure permise par la loi, Sahla Maroc n'est pas responsable des dommages résultant de l'utilisation du site ou de l'impossibilité de l'utiliser.
+Dans la mesure permise par la loi, Morocco Kit n'est pas responsable des dommages résultant de l'utilisation du site ou de l'impossibilité de l'utiliser.
 
 ## Modifications
 

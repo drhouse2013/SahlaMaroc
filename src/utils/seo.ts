@@ -5,10 +5,10 @@
  */
 import { LOCALE_META, HUB_SLUGS, type Locale } from '../i18n/config';
 import { SITE_URL } from '../../site.config.mjs';
+import { BRAND_CONFIG } from '../config/brand';
 
-export const SITE_NAME = 'Sahla Maroc';
-/** Nom de marque par langue : « Sahla Maroc » en français, « Sahla Morocco » ailleurs. */
-export const brandName = (lang: Locale) => (lang === 'fr' ? 'Sahla Maroc' : 'Sahla Morocco');
+export const SITE_NAME = BRAND_CONFIG.name;
+export const brandName = (_lang: Locale) => SITE_NAME;
 /** Logo utilisé dans le JSON-LD Organization (public/logo.png, 512x512) */
 export const LOGO_PATH = '/logo.png';
 /** Auteur principal (page À propos) */
@@ -18,7 +18,7 @@ export function buildTitle(title: string | undefined, lang: Locale): string {
   const name = brandName(lang);
   if (!title) return name;
   // Évite « … | Sahla Maroc » quand le titre contient déjà la marque, et les titres > 70 caractères.
-  if (title.includes('Sahla')) return title;
+  if (title.includes(name)) return title;
   const full = `${title} | ${name}`;
   return full.length <= 70 ? full : title;
 }
@@ -63,7 +63,6 @@ export function organizationRef(site: URL | undefined) {
   return {
     '@type': 'Organization',
     name: SITE_NAME,
-    alternateName: 'Sahla Morocco',
     url: absoluteUrl('/', site),
     logo: { '@type': 'ImageObject', url: absoluteUrl(LOGO_PATH, site), width: 512, height: 512 },
   };

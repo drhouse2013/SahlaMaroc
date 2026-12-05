@@ -1,0 +1,90 @@
+---
+import { LOCALES, LOCALE_META, type Locale } from '../i18n';
+
+const { lang } = Astro.props as { lang: Locale };
+const copy = {
+  fr: { message: 'Consulter le site dans votre langue préférée ?', accept: 'Continuer', dismiss: 'Fermer la suggestion de langue' },
+  en: { message: 'Browse the site in your preferred language?', accept: 'Continue', dismiss: 'Dismiss language suggestion' },
+  ar: { message: 'هل تود تصفح الموقع بلغتك المفضلة؟', accept: 'متابعة', dismiss: 'إغلاق اقتراح اللغة' },
+}[lang === 'en' || lang === 'ar' ? lang : 'fr'];
+const names = Object.fromEntries(LOCALES.map((code) => [code, LOCALE_META[code].label]));
+---
+
+<aside hidden data-language-suggestion aria-label={copy.message}>
+  <span>{copy.message}</span>
+  <a data-language-accept>{copy.accept} · <bdi data-language-name></bdi></a>
+  <button type="button" data-language-dismiss aria-label={copy.dismiss}>×</button>
+</aside>
+
+<script is:inline define:vars={{ lang, locales: LOCALES, names }}>
+  (() => {
+    const preferenceKey = 'morocco-kit:language';
+    const dismissalKey = 'morocco-kit:language-suggestion-dismissed';
+    const banner = document.querySelector('[data-language-suggestion]');
+    const links = [...document.querySelectorAll('a[data-lang-link]')];
+    function read(key, session) {
+      try { return (session ? sessionStorage : localStorage).getItem(key); }
+      catch { return null; }
+    }
+    function write(key, value, session) {
+      try { (session ? sessionStorage : localStorage).setItem(key, value); }
+      catch { /* The links also work without browser storage. */ }
+    }
+    function setupLink(link) {
+      if (link.dataset.langEquivalent === 'true') {
+        const target = new URL(link.href);
+        target.search = location.search;
+        target.hash = location.hash;
+        link.href = target.href;
+      }
+      link.addEventListener('click', () => write(preferenceKey, link.dataset.langLink, false));
+    }
+    links.forEach(setupLink);
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('footer a[data-lang-link]').forEach(setupLink);
+    }, { once: true });
+    if (!banner || locales.includes(read(preferenceKey, false)) || read(dismissalKey, true)) return;
+    const preferred = [...(navigator.languages || []), navigator.language || '']
+      .map((value) => value.toLowerCase().split('-')[0])
+      .find((value) => locales.includes(value));
+    if (!preferred || preferred === lang) return;
+    const link = links.find((candidate) => candidate.dataset.langLink === preferred && candidate.dataset.langEquivalent === 'true');
+    // Une suggestion ne doit pas faire perdre une page sans traduction.
+    if (!link) return;
+    const accept = banner.querySelector('[data-language-accept]');
+    accept.href = link.href;
+    const name = banner.querySelector('[data-language-name]');
+    name.lang = preferred;
+    name.textContent = names[preferred];
+    accept.addEventListener('click', () => write(preferenceKey, preferred, false));
+    banner.querySelector('[data-language-dismiss]').addEventListener('click', () => {
+      write(dismissalKey, '1', true);
+      banner.hidden = true;
+      document.querySelector('[data-lang-switcher] summary')?.focus({ preventScroll: true });
+    });
+    banner.hidden = false;
+  })();
+</script>
+
+<style>
+  aside:not([hidden]) {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .25rem .75rem;
+    padding: .375rem 1rem;
+    border-block-end: 1px solid var(--border, #ddd0be);
+    background: var(--surface, #fffaf2);
+    color: var(--text, #183a2d);
+    font-size: .875rem;
+  }
+  a, button { flex-shrink: 0; color: inherit; font-weight: 600; }
+  a { text-decoration: underline; text-underline-offset: .2em; }
+  button { min-inline-size: 2rem; min-block-size: 2rem; border-radius: .375rem; font-size: 1.25rem; }
+  a:hover { text-decoration-thickness: .14em; }
+  button:hover { background: var(--surface-2, #efe6d9); }
+  :is(a, button):focus-visible { outline: 2px solid currentColor; outline-offset: .125rem; }
+</style>
