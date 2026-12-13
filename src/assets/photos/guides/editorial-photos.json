@@ -26,16 +26,16 @@
     }
   },
   "motorway": {
-    "file": "autoroute-marrakech-agadir.jpg",
-    "credit": "Abdeaitali",
+    "file": "autoroute-timlilt-20251027.jpg",
+    "credit": "Timothy A. Gonsalves (Tagooty)",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Highway_Marrakech_Agadir_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Casablanca_Agadir_Autoroute_Timlilt_Oct25_A7CR_08362.jpg",
     "alt": {
-      "fr": "Autoroute entre Marrakech et Agadir",
-      "en": "Motorway between Marrakech and Agadir",
-      "es": "Autopista entre Marrakech y Agadir",
-      "de": "Autobahn zwischen Marrakesch und Agadir",
-      "ar": "الطريق السيار بين مراكش وأكادير"
+      "fr": "Autoroute en direction d’Agadir près de Timlilt",
+      "en": "Motorway towards Agadir near Timlilt",
+      "es": "Autopista hacia Agadir cerca de Timlilt",
+      "de": "Autobahn Richtung Agadir bei Timlilt",
+      "ar": "الطريق السيار باتجاه أكادير قرب تيمليلت"
     }
   },
   "cheap-flights-europe-morocco": {
